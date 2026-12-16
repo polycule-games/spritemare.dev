@@ -13,7 +13,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 
@@ -34,7 +34,7 @@
 <section class="hero">
   <div class="wrap hero-in">
     <p class="eyebrow">Game engine &middot; AI-directed IDE</p>
-    <h1>Describe the game.<br><span class="grad" aria-hidden="true">Ship it to <span class="flip" id="flip">a Dreamcast.</span></span><span class="sr-only">Ship it to Dreamcast, macOS, Windows, Linux, SteamOS or PSX.</span></h1>
+    <h1>Describe the game.<br><span class="grad" aria-hidden="true">Ship it to <span class="flip" id="flip">Dreamcast.</span></span><span class="sr-only">Ship it to Dreamcast, macOS, Windows, Linux, SteamOS or PSX.</span></h1>
     <p class="lead">Spritemare is an agent-first pipeline for making 2D and 3D games for the <b>Sega Dreamcast</b>, <b>PlayStation&nbsp;3</b> and desktop. Games are plain JSON, screenplay-style scripts and tiny C99 behaviors, checked by a deterministic CLI and edited through a native macOS IDE with an AI Director.</p>
     <div class="btns">
       <a class="btn" href="#ide">See the IDE</a>
@@ -275,7 +275,7 @@
 (function(){
   var el=document.getElementById('flip');
   if(!el||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-  var words=['a Dreamcast.','macOS.','Windows.','Linux.','SteamOS.','a PSX.'],i=0;
+  var words=['Dreamcast.','macOS.','Windows.','Linux.','SteamOS.','PSX.'],i=0;
   setInterval(function(){
     el.classList.add('out');
     setTimeout(function(){i=(i+1)%words.length;el.textContent=words[i];el.classList.remove('out');},350);
