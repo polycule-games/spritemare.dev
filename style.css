@@ -99,3 +99,6 @@ footer .brand{font-size:15px;margin:0}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.strip img{transition:none}}
 
 .built{font-size:13px;opacity:.85}
+
+.strip.wide{grid-template-columns:repeat(2,1fr)}
+.strip.wide img{image-rendering:auto;aspect-ratio:16/9;object-fit:cover}

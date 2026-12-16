@@ -23,7 +23,7 @@
     <nav>
       <a href="#engine">Engine</a>
       <a href="#ide">IDE</a>
-      <a href="#demos">Demos</a>
+      <a href="#demos">Games</a>
       <a href="#targets">Targets</a>
     </nav>
   </div>
@@ -38,7 +38,7 @@
     <p class="lead">Spritemare is an agent-first pipeline for making 2D and 3D games for the <b>Sega Dreamcast</b>, <b>PlayStation&nbsp;3</b> and desktop. Games are plain JSON, screenplay-style scripts and tiny C99 behaviors, checked by a deterministic CLI and edited through a native macOS IDE with an AI Director.</p>
     <div class="btns">
       <a class="btn" href="#ide">See the IDE</a>
-      <a class="btn alt" href="#demos">Play the demos</a>
+      <a class="btn alt" href="#demos">See the games</a>
     </div>
   </div>
   <div class="wrap hero-shot">
@@ -139,9 +139,28 @@
 
 <section id="demos">
   <div class="wrap">
-    <p class="eyebrow">Demos</p>
-    <h2>Four games, zero game code</h2>
-    <p class="sub">Each demo is a complete game made only of JSON tables, generated art and audio, and the engine's kits. All shots below are real frames rendered headless by the engine itself, shown at 640&times;480 (the Dreamcast profile).</p>
+    <p class="eyebrow">Games</p>
+    <h2>Five games, one engine</h2>
+    <p class="sub">Wyrmsworn is our full-length JRPG. The other four are demos, each a complete game made only of JSON tables, generated art and audio, and the engine's kits, with no game code. The demo shots are real frames rendered headless by the engine itself at 640&times;480 (the Dreamcast profile).</p>
+
+    <article class="demo">
+      <div class="demo-text">
+        <p class="tagline">Sprite JRPG &middot; <code>jrpg</code> kit &middot; flagship</p>
+        <h3>WYRMSWORN</h3>
+        <p><i>The Ember of Ysmeir.</i> The world is built on the bones of dead gods, and someone is trying to wake one up. A full-length story with towns you can walk into, turn-based battles, a party, shops and cutscenes, all running on Spritemare and edited in the IDE above.</p>
+        <ul class="facts">
+          <li>15 chapters of story, 72 enemies and a cast of characters, all plain JSON and screenplay scripts</li>
+          <li>Pre-rendered sprites and painted tiles, with per-hero battle voices</li>
+          <li>Windows and Mac demo at <a href="https://polyculegames.com">polyculegames.com</a></li>
+        </ul>
+      </div>
+      <div class="strip wide">
+        <img src="img/demos/wyrm_village.jpg" alt="Wyrmsworn: the village of Gullhaven" width="960" height="540" loading="lazy">
+        <img src="img/demos/wyrm_boss.jpg" alt="Wyrmsworn: a turn-based boss battle against the Marrow Revenant" width="960" height="540" loading="lazy">
+        <img src="img/demos/wyrm_battle.jpg" alt="Wyrmsworn: auto-battle in a swamp" width="960" height="540" loading="lazy">
+        <img src="img/demos/wyrm_wyrmshift.jpg" alt="Wyrmsworn: a cutscene of the hero wreathed in fire" width="960" height="540" loading="lazy">
+      </div>
+    </article>
 
     <article class="demo">
       <div class="demo-text">
@@ -248,7 +267,7 @@
   function close(){lb.hidden=true;im.removeAttribute('src');}
   document.addEventListener('click',function(e){
     var t=e.target;
-    if(t.tagName==='IMG'&&t.closest('.shot,.strip')){im.src=t.src;im.alt=t.alt;im.className=t.closest('.strip')?'px':'';lb.hidden=false;}
+    if(t.tagName==='IMG'&&t.closest('.shot,.strip')){im.src=t.src;im.alt=t.alt;im.className=(t.closest('.strip')&&!t.closest('.wide'))?'px':'';lb.hidden=false;}
     else if(lb.contains(t)){close();}
   });
   document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
