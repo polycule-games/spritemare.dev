@@ -74,6 +74,8 @@ h3{margin:0 0 8px;font:700 19px var(--sans)}
 .facts li{padding-left:18px;position:relative}
 .facts li::before{content:"\25B8";position:absolute;left:0;color:var(--pink)}
 .strip{display:grid;gap:10px;grid-template-columns:repeat(4,1fr)}
+.strip.three{grid-template-columns:repeat(3,1fr)}
+.badge-new{display:inline-block;margin-right:6px;padding:1px 7px;border-radius:999px;background:var(--pink);color:#0b0e1a;font:800 10.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;vertical-align:1px}
 .strip.two{grid-template-columns:repeat(2,1fr);max-width:520px}
 .strip img{border-radius:8px;border:1px solid var(--line);image-rendering:pixelated;cursor:zoom-in;background:#000;transition:transform .15s}
 .strip img:hover{transform:translateY(-3px)}
@@ -92,7 +94,7 @@ footer .brand{font-size:15px;margin:0}
 @media (max-width:900px){
   .split{grid-template-columns:1fr}
   .demo{grid-template-columns:1fr}
-  .strip{grid-template-columns:repeat(2,1fr)}
+  .strip,.strip.three{grid-template-columns:repeat(2,1fr)}
   .nav nav{gap:14px}
 }
 @media (max-width:520px){
