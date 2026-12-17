@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Spritemare: an agent-first game engine and IDE for Dreamcast, PS3 and desktop</title>
+<title>Spritemare: an agent-first game engine and IDE for Dreamcast, PS3, N64 and desktop</title>
 <meta name="description" content="Spritemare is a data-driven game engine with a deterministic CLI, and an AI-directed macOS IDE. Build 2D and 3D games for Dreamcast, PlayStation 3 and desktop from JSON, screenplays and small C99 behaviors.">
 <meta property="og:title" content="Spritemare">
-<meta property="og:description" content="An agent-first game engine and IDE for Dreamcast, PS3 and desktop.">
+<meta property="og:description" content="An agent-first game engine and IDE for Dreamcast, PS3, N64 and desktop.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://spritemare.dev/">
 <meta property="og:image" content="https://spritemare.dev/img/og.jpg">
@@ -34,8 +34,8 @@
 <section class="hero">
   <div class="wrap hero-in">
     <p class="eyebrow">Game engine &middot; AI-directed IDE</p>
-    <h1>Describe the game.<br><span class="grad" aria-hidden="true">Ship it to <span class="flip" id="flip">Dreamcast.</span></span><span class="sr-only">Ship it to Dreamcast, macOS, Windows, Linux, SteamOS or PSX.</span></h1>
-    <p class="lead">Spritemare is an agent-first pipeline for making 2D and 3D games for the <b>Sega Dreamcast</b>, <b>PlayStation&nbsp;3</b> and desktop. Games are plain JSON, screenplay-style scripts and tiny C99 behaviors, checked by a deterministic CLI and edited through a native macOS IDE with an AI Director.</p>
+    <h1>Describe the game.<br><span class="grad" aria-hidden="true">Ship it to <span class="flip" id="flip">Dreamcast.</span></span><span class="sr-only">Ship it to Dreamcast, macOS, Windows, Linux, SteamOS, PSX, PS3 or N64.</span></h1>
+    <p class="lead">Spritemare is an agent-first pipeline for making 2D and 3D games for the <b>Sega Dreamcast</b>, <b>PlayStation&nbsp;3</b>, <b>Nintendo&nbsp;64</b> (2D, experimental) and desktop. Games are plain JSON, screenplay-style scripts and tiny C99 behaviors, checked by a deterministic CLI and edited through a native macOS IDE with an AI Director.</p>
     <div class="btns">
       <a class="btn" href="#ide">See the IDE</a>
       <a class="btn alt" href="#demos">See the games</a>
@@ -57,7 +57,7 @@
     <div class="grid g3">
       <article class="card">
         <h3>One content set, many targets</h3>
-        <p>The same game cooks into a Dreamcast pack, a PS3 pack or a desktop preview, and the preview loads exactly the pack the console would get. Dreamcast is the default profile, so content is built to the strictest budget first and <code>cook</code> fails when a scene blows the RAM, VRAM, triangle, draw-call or sound-RAM budget.</p>
+        <p>The same game cooks into a Dreamcast pack, a PS3 pack (big-endian, RSX), an N64 ROM or a desktop preview, and the preview loads exactly the pack the console would get. Dreamcast is the default profile, so content is built to the strictest budget first and <code>cook</code> fails when a scene blows the RAM, VRAM, triangle, draw-call or sound-RAM budget.</p>
       </article>
       <article class="card">
         <h3>Every command returns a JSON report</h3>
@@ -83,6 +83,7 @@
     <pre class="term" aria-label="Example commands"><span class="c"># validate, test headless, then play</span>
 <span class="p">$</span> spritemare validate -p mygame
 <span class="p">$</span> spritemare test -p mygame -t dreamcast -q
+<span class="p">$</span> spritemare test -p mygame -t ps3 -q
 <span class="p">$</span> spritemare sim -p mygame --scene scn_stage1 --frames 600 --screenshot out.png
 <span class="p">$</span> spritemare run -p mygame --hot</pre>
   </div>
@@ -245,6 +246,7 @@
     <div class="grid g3">
       <article class="card"><h3>Sega Dreamcast</h3><p>KallistiOS backend in Docker. Builds a <code>.cdi</code>. The strictest content profile and the default.</p></article>
       <article class="card"><h3>PlayStation 3</h3><p>PSL1GHT backend with the RSX renderer, big-endian packs, builds a <code>.pkg</code>. Runs on real hardware.</p></article>
+      <article class="card"><h3>Nintendo 64</h3><p>libdragon backend for 2D games: RDP sprites with real alpha, builds a <code>.z64</code> ROM. Experimental: not yet run on hardware.</p></article>
       <article class="card"><h3>Desktop</h3><p>SDL2 and OpenGL on macOS, Linux and Windows. Fast preview plus signed release packaging with auto-update.</p></article>
     </div>
     <p class="note">Spritemare is built by <a href="https://polyculegames.com">Polycule Games</a>, who also make Wyrmsworn.</p>
@@ -275,7 +277,7 @@
 (function(){
   var el=document.getElementById('flip');
   if(!el||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-  var words=['Dreamcast.','macOS.','Windows.','Linux.','SteamOS.','PSX.'],i=0;
+  var words=['Dreamcast.','macOS.','Windows.','Linux.','SteamOS.','PSX.','PS3.','N64.'],i=0;
   setInterval(function(){
     el.classList.add('out');
     setTimeout(function(){i=(i+1)%words.length;el.textContent=words[i];el.classList.remove('out');},350);
