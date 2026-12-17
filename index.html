@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Spritemare: an agent-first game engine and IDE for Dreamcast, PS3, N64 and desktop</title>
+<title>Spritemare: an agent-first game engine and IDE for Dreamcast, PSX, PS3, N64 and desktop</title>
 <meta name="description" content="Spritemare is a data-driven game engine with a deterministic CLI, and an AI-directed macOS IDE. Build 2D and 3D games for Dreamcast, PlayStation 3 and desktop from JSON, screenplays and small C99 behaviors.">
 <meta property="og:title" content="Spritemare">
-<meta property="og:description" content="An agent-first game engine and IDE for Dreamcast, PS3, N64 and desktop.">
+<meta property="og:description" content="An agent-first game engine and IDE for Dreamcast, PSX, PS3, N64 and desktop.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://spritemare.dev/">
 <meta property="og:image" content="https://spritemare.dev/img/og.jpg">
@@ -245,9 +245,12 @@
     <h2>Retro hardware, modern workflow</h2>
     <div class="grid g3">
       <article class="card"><h3>Sega Dreamcast</h3><p>KallistiOS backend in Docker. Builds a <code>.cdi</code>. The strictest content profile and the default.</p></article>
+      <article class="card"><h3>PlayStation (PSX)</h3><p>PSn00bSDK backend in Docker for 2D games, builds a <code>.bin/.cue</code> disc image. Opt-in with <code>-t psx</code>.</p></article>
       <article class="card"><h3>PlayStation 3</h3><p>PSL1GHT backend with the RSX renderer, big-endian packs, builds a <code>.pkg</code>. Runs on real hardware.</p></article>
       <article class="card"><h3>Nintendo 64</h3><p>libdragon backend for 2D games: RDP sprites with real alpha, builds a <code>.z64</code> ROM. Experimental: not yet run on hardware.</p></article>
-      <article class="card"><h3>Desktop</h3><p>SDL2 and OpenGL on macOS, Linux and Windows. Fast preview plus signed release packaging with auto-update.</p></article>
+      <article class="card"><h3>macOS</h3><p>SDL2 and OpenGL desktop build. Fast preview, plus signed release packaging with auto-update.</p></article>
+      <article class="card"><h3>Windows</h3><p>SDL2 and OpenGL desktop build, so the same pack you cook for a console runs on Windows.</p></article>
+      <article class="card"><h3>Linux &amp; SteamOS</h3><p>SDL2 and OpenGL desktop build for Linux, including SteamOS.</p></article>
     </div>
     <p class="note">Spritemare is built by <a href="https://polyculegames.com">Polycule Games</a>, who also make Wyrmsworn.</p>
   </div>
