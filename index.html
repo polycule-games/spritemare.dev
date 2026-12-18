@@ -66,7 +66,7 @@
       </article>
       <article class="card">
         <h3>Dialogue and cutscenes as screenplays</h3>
-        <p><code>.sms</code> files compile to bytecode for a small VM with one blocking main thread and four background threads. Hook arguments are type-checked against your tables.</p>
+        <p><code>.sms</code> files compile to bytecode for a small VM with one blocking main thread and four background threads. Hook arguments are type-checked against your tables. A non-blocking <code>tween</code> command eases an entity to a spot, with easing, while the dialogue carries on, so characters can move during a conversation.</p>
       </article>
       <article class="card">
         <h3>Kits with data contracts</h3>
@@ -102,6 +102,7 @@
         <li><b>It plays its own changes.</b> For anything visible in play it runs the scratch copy headless, takes a screenshot, reads back on-screen text, music, flags and entities, and fixes its edits before you see them.</li>
         <li><b>It can change the engine</b> when content alone can't. Engine edits stay local and revertible until you choose Ship.</li>
         <li><b>Story-level checks.</b> Continuity finds dead flags, missing labels and quests that never start or finish across every script, and compares storyboards with what is actually implemented.</li>
+        <li><b>Steer it while it works.</b> A message sent mid-turn is picked up at its next step, and &#8984;&#8629; stops it and sends now. Task lists keep going until every step is done, and a meter shows how full the thread is.</li>
         <li><b>Round-trip-safe editors</b> for tables, scenes, maps, scripts and timelines that write back with the file's original key order, so diffs stay small.</li>
       </ul>
       <figure class="shot frame tall">
@@ -112,8 +113,8 @@
     <h3 class="gh">Wyrmsworn, open in the IDE</h3>
     <div class="gallery">
       <figure class="shot frame">
-        <img src="img/ide/scene-editor.jpg" alt="Scene editor with the Gullhaven map, entities and triggers" width="1600" height="1224" loading="lazy">
-        <figcaption><b>Scene editor.</b> The tilemap drawn from its tileset, with draggable entities and triggers and an inspector.</figcaption>
+        <img src="img/ide/scene-editor.jpg" alt="Scene editor with the Gullhaven map, entities and triggers, with Motion mode available for animating characters" width="1600" height="1224" loading="lazy">
+        <figcaption><b>Scene editor.</b> The tilemap drawn from its tileset, with draggable entities and triggers and an inspector. Motion mode animates characters right on the map: scrub through a script&rsquo;s dialogue, drag a character to place it, move on and place it again, and the keyframes are written as <code>tween</code> lines between the spoken lines, with a lane per character, undo, and existing <code>move</code> lines shown as keyframes you can drag.</figcaption>
       </figure>
       <figure class="shot frame">
         <img src="img/ide/assets.jpg" alt="Asset browser showing battle backdrops and an inspector" width="1600" height="1224" loading="lazy">
@@ -125,7 +126,7 @@
       </figure>
       <figure class="shot frame">
         <img src="img/ide/timeline.jpg" alt="Cutscene timeline with slides, fades and waits on a time axis" width="1600" height="1224" loading="lazy">
-        <figcaption><b>Cutscene timeline.</b> Slides, fades, waits and audio on a 60 fps time axis.</figcaption>
+        <figcaption><b>Cutscene timeline.</b> Slides, fades, waits, audio and character moves on a 60 fps time axis, with a lane for each character that moves and a stage you can drag them around.</figcaption>
       </figure>
       <figure class="shot frame">
         <img src="img/ide/story-bible.jpg" alt="Story bible with chapter cards and status" width="1600" height="1224" loading="lazy">
