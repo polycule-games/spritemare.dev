@@ -67,6 +67,9 @@ h3{margin:0 0 8px;font:700 19px var(--sans)}
 /* cards in a row are the same height: the caption fills what the picture leaves, so no card shows an empty black block */
 .gallery .shot{display:flex;flex-direction:column}
 .gallery .shot figcaption{flex:1}
+/* every picture in the gallery gets the same shape, so the captions start on the same line across a row */
+.gallery .shot img{aspect-ratio:1600/1224;object-fit:cover;object-position:top}
+.gallery .shot img.keep-bottom{object-position:bottom}
 
 .demo{display:grid;gap:28px;grid-template-columns:minmax(260px,.8fr) 2fr;align-items:center;padding:36px 0;border-top:1px solid var(--line)}
 .demo:first-of-type{border-top:0;padding-top:0}
