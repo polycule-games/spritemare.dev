@@ -36,7 +36,7 @@
   <div class="wrap hero-in">
     <p class="eyebrow">Game engine &middot; AI-directed IDE</p>
     <h1>Describe the game.<br><span class="grad" aria-hidden="true">Ship it to <span class="flip" id="flip">Dreamcast.</span></span><span class="sr-only">Ship it to Dreamcast, macOS, Windows, Linux, SteamOS, PSX, PS3 or N64.</span></h1>
-    <p class="lead">Spritemare is an agent-first pipeline for making 2D and 3D games for the <b>Sega Dreamcast</b>, <b>PlayStation&nbsp;3</b>, <b>Nintendo&nbsp;64</b> (2D, experimental) and desktop. Games are plain JSON, screenplay-style scripts and tiny C99 behaviors, checked by a deterministic CLI and edited through a native macOS IDE with an AI Director.</p>
+    <p class="lead">Spritemare is an agent-first pipeline for making 2D and 3D games for the <b>Sega Dreamcast</b>, <b>PlayStation&nbsp;3</b>, <b>Nintendo&nbsp;64</b> (2D, experimental) and desktop. Games are plain JSON, screenplay-style scripts and tiny C99 behaviors, checked by a deterministic CLI and edited through an IDE with an AI Director: native on macOS, with an early version for Windows.</p>
     <div class="btns">
       <a class="btn" href="#ide">See the IDE</a>
       <a class="btn alt" href="#demos">See the games</a>
@@ -66,7 +66,7 @@
       </article>
       <article class="card">
         <h3>Dialogue and cutscenes as screenplays</h3>
-        <p><code>.sms</code> files compile to bytecode for a small VM with one blocking main thread and four background threads. Hook arguments are type-checked against your tables. A non-blocking <code>tween</code> command eases an entity to a spot, with easing, while the dialogue carries on, so characters can move during a conversation.</p>
+        <p><code>.sms</code> files compile to bytecode for a small VM with one blocking main thread and four background threads. Hook arguments are type-checked against your tables. A non-blocking <code>tween</code> command eases an entity to a spot, with easing, while the dialogue carries on, so characters can move during a conversation, and a <code>camera</code> command pans the view the same way.</p>
       </article>
       <article class="card">
         <h3>Kits with data contracts</h3>
@@ -94,15 +94,18 @@
   <div class="wrap">
     <p class="eyebrow">The IDE</p>
     <h2>A game-aware Director, not a chat beside an editor</h2>
-    <p class="sub">Spritemare is a native SwiftUI app for macOS. The screenshots below are a real project: <b>Wyrmsworn</b>, a sprite JRPG with 72 enemies and a 15-chapter story, open in the IDE.</p>
+    <p class="sub">Spritemare is a native SwiftUI app for macOS. An early Windows version carries the same Director, files, engine tasks and source control, comes with the engine inside, and updates itself. The screenshots below are a real project: <b>Wyrmsworn</b>, a sprite JRPG with 72 enemies and a 15-chapter story, open in the IDE.</p>
 
     <div class="split">
       <ul class="points">
         <li><b>Patches, not guesses.</b> The Director proposes search/replace edits on a scratch copy, validates them (up to three automatic repair rounds), tests them, and shows a diff to Accept, Reject or Re-roll. Nothing touches your project until you accept.</li>
         <li><b>It plays its own changes.</b> For anything visible in play it runs the scratch copy headless, takes a screenshot, reads back on-screen text, music, flags and entities, and fixes its edits before you see them.</li>
-        <li><b>It can change the engine</b> when content alone can't. Engine edits stay local and revertible until you choose Ship.</li>
+        <li><b>It can change the engine</b> when content alone can't, or write a kit of your own. Those changes are saved inside the game as a patch on top of the stock engine, so they travel with the game's repository, show up as a list you can undo one by one, and never touch anyone else's game.</li>
+        <li><b>Generators stay in step.</b> If a change edits a script that generates scenes or tables, accepting it runs that script and merges its output with the edits already made by hand, so regenerating never throws work away.</li>
         <li><b>Story-level checks.</b> Continuity finds dead flags, missing labels and quests that never start or finish across every script, and compares storyboards with what is actually implemented.</li>
-        <li><b>Steer it while it works.</b> A message sent mid-turn is picked up at its next step, and &#8984;&#8629; stops it and sends now. Task lists keep going until every step is done, and a meter shows how full the thread is.</li>
+        <li><b>Steer it while it works.</b> A message sent mid-turn is picked up at its next step, and &#8984;&#8629; stops it and sends now. Task lists keep going until every step is done, and a meter shows how full the thread is. A test that was already failing before the change is named and set aside instead of derailing the turn.</li>
+        <li><b>Play from here.</b> After an accepted change it offers to start the game in the scene it edited, with the flags the story would have set by then. Pending changes to a scene are drawn over the map before you accept.</li>
+        <li><b>Your choice of model.</b> The Director runs on Claude Code, Codex CLI or Gemini, and can draw pictures in the chat and wire them into the game.</li>
         <li><b>Round-trip-safe editors</b> for tables, scenes, maps, scripts and timelines that write back with the file's original key order, so diffs stay small.</li>
       </ul>
       <figure class="shot frame tall">
@@ -118,7 +121,7 @@
       </figure>
       <figure class="shot frame">
         <img src="img/ide/motion.jpg" alt="Scene editor in Motion mode: a character's path across the Brinemarket map with numbered keyframes, and a strip of the script's dialogue with a lane of moves under it" width="1200" height="1190" loading="lazy">
-        <figcaption><b>Motion.</b> Scrub through a script&rsquo;s dialogue, drag a character to place it, move on and place it again. The numbered path is written as <code>tween</code> lines between the spoken lines, with a lane per character, undo, and existing <code>move</code> lines shown as keyframes you can drag.</figcaption>
+        <figcaption><b>Motion.</b> Scrub through a script&rsquo;s dialogue, drag a character to place it, move on and place it again. The numbered path is written as <code>tween</code> lines between the spoken lines, with a lane per character, undo, and existing <code>move</code> lines shown as keyframes you can drag. The camera has keyframes too, written as <code>camera</code> pans.</figcaption>
       </figure>
       <figure class="shot frame">
         <img src="img/ide/assets.jpg" alt="Asset browser showing battle backdrops and an inspector" width="1600" height="1224" loading="lazy">
@@ -148,13 +151,13 @@
   <div class="wrap">
     <p class="eyebrow">Kits</p>
     <h2>Nine genre kits</h2>
-    <p class="sub">A kit is a genre system in portable C99 plus a <code>kit.json</code> data contract. You fill in tables; the validator checks them against the contract. The grid-battle kits share one core, and every kit runs on the Dreamcast budget.</p>
+    <p class="sub">A kit is a genre system in portable C99 plus a <code>kit.json</code> data contract. You fill in tables; the validator checks them against the contract. The grid-battle kits share one core, and every kit runs on the Dreamcast budget. A game can also carry a kit of its own: it lives in the game's repository and is applied on top of the engine.</p>
     <div class="grid g3">
       <article class="card"><h3>tactics</h3><p>Grid battles with phases, counters, a weapon triangle, XP and levels, a persistent roster and rout, seize or boss objectives.</p></article>
       <article class="card"><h3>wargame</h3><p>Funds, factories, city capture, nine unit types with damage tables, indirect fire, fog of war and a skirmish AI.</p></article>
       <article class="card"><h3>racing</h3><p>Top-down racing on ASCII tile tracks: checkpoints, laps, surfaces that change grip and speed, boost pads and AI drivers.</p></article>
       <article class="card"><h3>antigrav</h3><p>3D hover racing on banked spline ribbons: pads, weapons, shields, rival AI, chase camera and a minimap. Desktop, Dreamcast and PS3.</p></article>
-      <article class="card"><h3>jrpg</h3><p>Overworld, towns, dialogue, turn-based and auto battles, skills, items, shops and saves.</p></article>
+      <article class="card"><h3>jrpg</h3><p>Overworld, towns, dialogue, turn-based and auto battles, skills, items, shops, and a System menu with save and load. Enemies press harder when a fight is going too easily.</p></article>
       <article class="card"><h3>platformer</h3><p>Tile-based platforming with enemies, hazards, pickups and per-level goals.</p></article>
       <article class="card"><h3>shmup2d and shmup3d</h3><p>Scrolling shooters in 2D and low-poly 3D with bullet patterns, wave formations, weapons and bosses.</p></article>
       <article class="card"><h3>puzzle</h3><p>Falling-tile word puzzler with chains, special tiles and a built-in dictionary.</p></article>
@@ -345,7 +348,7 @@
       <article class="card"><h3>PlayStation 3</h3><p>PSL1GHT backend with the RSX renderer, big-endian packs, builds a <code>.pkg</code>. Runs on real hardware.</p></article>
       <article class="card"><h3>Nintendo 64</h3><p>libdragon backend for 2D games: RDP sprites with real alpha, builds a <code>.z64</code> ROM. Experimental: not yet run on hardware.</p></article>
       <article class="card"><h3>macOS</h3><p>SDL2 and OpenGL desktop build. Fast preview, plus signed release packaging with auto-update.</p></article>
-      <article class="card"><h3>Windows</h3><p>SDL2 and OpenGL desktop build, so the same pack you cook for a console runs on Windows.</p></article>
+      <article class="card"><h3>Windows</h3><p>SDL2 and OpenGL desktop build, so the same pack you cook for a console runs on Windows. The engine's command line runs natively on Windows too.</p></article>
       <article class="card"><h3>Linux &amp; SteamOS</h3><p>SDL2 and OpenGL desktop build for Linux, including SteamOS.</p></article>
     </div>
     <p class="note">Spritemare is built by <a href="https://polyculegames.com">Polycule Games</a>, who also make Wyrmsworn.</p>
