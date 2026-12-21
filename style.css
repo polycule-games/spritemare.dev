@@ -64,6 +64,9 @@ h3{margin:0 0 8px;font:700 19px var(--sans)}
 .points b{color:var(--ink)}
 .gh{font-size:22px;margin:0 0 20px}
 .gallery{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(340px,1fr))}
+/* cards in a row are the same height: the caption fills what the picture leaves, so no card shows an empty black block */
+.gallery .shot{display:flex;flex-direction:column}
+.gallery .shot figcaption{flex:1}
 
 .demo{display:grid;gap:28px;grid-template-columns:minmax(260px,.8fr) 2fr;align-items:center;padding:36px 0;border-top:1px solid var(--line)}
 .demo:first-of-type{border-top:0;padding-top:0}
