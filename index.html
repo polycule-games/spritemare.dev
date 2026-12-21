@@ -13,7 +13,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 
@@ -103,6 +103,7 @@
         <li><b>It can change the engine</b> when content alone can't, or write a kit of your own. Those changes are saved inside the game as a patch on top of the stock engine, so they travel with the game's repository, show up as a list you can undo one by one, and never touch anyone else's game.</li>
         <li><b>Generators stay in step.</b> If a change edits a script that generates scenes or tables, accepting it runs that script and merges its output with the edits already made by hand, so regenerating never throws work away.</li>
         <li><b>Story-level checks.</b> Continuity finds dead flags, missing labels and quests that never start or finish across every script, and compares storyboards with what is actually implemented.</li>
+        <li><b>Balance check.</b> The game plays itself at several levels and shows, in a grid, what is won and lost and what changed since the baseline you saved, so a tuning change that breaks a boss is caught before a player finds it. Each kind of game names its own things: a role-playing game checks fights at party levels.</li>
         <li><b>Steer it while it works.</b> A message sent mid-turn is picked up at its next step, and &#8984;&#8629; stops it and sends now. Task lists keep going until every step is done, and a meter shows how full the thread is. A test that was already failing before the change is named and set aside instead of derailing the turn.</li>
         <li><b>Play from here.</b> After an accepted change it offers to start the game in the scene it edited, with the flags the story would have set by then. Pending changes to a scene are drawn over the map before you accept.</li>
         <li><b>Your choice of model.</b> The Director runs on Claude Code, Codex CLI or Gemini, and can draw pictures in the chat and wire them into the game.</li>
@@ -138,6 +139,10 @@
       <figure class="shot frame">
         <img src="img/ide/story-bible.jpg" alt="Story bible with chapter cards and status" width="1600" height="1224" loading="lazy">
         <figcaption><b>Story bible and Plan.</b> Chapters with status, checked against the scripts that exist.</figcaption>
+      </figure>
+      <figure class="shot frame">
+        <img src="img/ide/balance.jpg" alt="Balance tab: a grid of the demo game's fights against party levels, green where won and red where lost, with the ones that changed since the baseline listed above" width="1600" height="1224" loading="lazy">
+        <figcaption><b>Balance.</b> The game plays itself at several levels and shows what got harder or easier since your saved baseline.</figcaption>
       </figure>
       <figure class="shot frame">
         <img src="img/ide/characters.jpg" alt="Character profile page for the Acolyte with portrait and details" width="1600" height="1224" loading="lazy">
