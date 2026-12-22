@@ -35,7 +35,7 @@
 <section class="hero">
   <div class="wrap hero-in">
     <p class="eyebrow">Game engine &middot; AI-directed IDE</p>
-    <h1>Describe the game.<br><span class="grad" aria-hidden="true">Ship it to <span class="flip" id="flip">Dreamcast.</span></span><span class="sr-only">Ship it to Dreamcast, macOS, Windows, Linux, SteamOS, PSX, PS3 or N64.</span></h1>
+    <h1>Describe the game.<br><span class="grad" aria-hidden="true">Ship it to <span class="flip" id="flip">Dreamcast.</span></span><span class="sr-only">Ship it to Dreamcast, macOS, Windows, Linux, SteamOS, the web, PSX, PS3 or N64.</span></h1>
     <p class="lead">Spritemare is an agent-first pipeline for making 2D and 3D games for the <b>Sega Dreamcast</b>, <b>PlayStation&nbsp;3</b>, <b>Nintendo&nbsp;64</b> (2D, experimental) and desktop. Games are plain JSON, screenplay-style scripts and tiny C99 behaviors, checked by a deterministic CLI and edited through an IDE with an AI Director: native on macOS, with an early version for Windows.</p>
     <div class="btns">
       <a class="btn" href="#ide">See the IDE</a>
@@ -355,6 +355,7 @@
       <article class="card"><h3>macOS</h3><p>SDL2 and OpenGL desktop build. Fast preview, plus signed release packaging with auto-update.</p></article>
       <article class="card"><h3>Windows</h3><p>SDL2 and OpenGL desktop build, so the same pack you cook for a console runs on Windows. The engine's command line runs natively on Windows too.</p></article>
       <article class="card"><h3>Linux &amp; SteamOS</h3><p>SDL2 and OpenGL desktop build for Linux, including SteamOS.</p></article>
+      <article class="card"><h3>Web</h3><p>WebAssembly and WebGL&nbsp;2 build through Emscripten. <code>build --wasm</code> makes a folder any static web host can serve, with saves kept in the browser and on-screen controls on phones. New and experimental.</p></article>
     </div>
     <p class="note">Spritemare is built by <a href="https://polyculegames.com">Polycule Games</a>, who also make Wyrmsworn.</p>
   </div>
@@ -384,7 +385,7 @@
 (function(){
   var el=document.getElementById('flip');
   if(!el||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-  var words=['Dreamcast.','macOS.','Windows.','Linux.','SteamOS.','PSX.','PS3.','N64.'],i=0;
+  var words=['Dreamcast.','macOS.','Windows.','Linux.','SteamOS.','the web.','PSX.','PS3.','N64.'],i=0;
   setInterval(function(){
     el.classList.add('out');
     setTimeout(function(){i=(i+1)%words.length;el.textContent=words[i];el.classList.remove('out');},350);
