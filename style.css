@@ -39,6 +39,8 @@ h3{margin:0 0 8px;font:700 19px var(--sans)}
 .btn{display:inline-block;padding:13px 24px;border-radius:10px;font:700 15px var(--sans);text-decoration:none;color:#1a0716;background:linear-gradient(90deg,var(--pink),#ff8bb8);border:1px solid transparent}
 .btn.alt{background:transparent;color:var(--ink);border-color:#3b4377}
 .btn:hover{filter:brightness(1.1)}
+.btns.play{margin-top:18px;align-items:center}
+.btn-note{font-size:13.5px;color:var(--mute)}
 .hero-shot{max-width:1000px}
 .cap{color:var(--mute);font-size:14.5px;margin:12px 4px 0;text-align:center}
 
