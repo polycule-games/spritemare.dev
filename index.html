@@ -3,29 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Spritemare: an agent-first game engine and IDE for the web, Dreamcast, PSX, PS3, N64 and desktop</title>
-<meta name="description" content="Spritemare is a data-driven game engine with a deterministic CLI, and an AI-directed macOS IDE. Build 2D and 3D games for the web, Dreamcast, PlayStation 3 and desktop from JSON, screenplays and small C99 behaviors.">
-<meta property="og:title" content="Spritemare">
-<meta property="og:description" content="An agent-first game engine and IDE for the web, Dreamcast, PSX, PS3, N64 and desktop.">
+<title>Spritemare: build a game in minutes, share it with your family</title>
+<meta name="description" content="Spritemare is an AI game maker for people with something to share. Describe a game, and the AI Director builds it, tests it and plays it before you accept the change. Pick an era and get its style. Games run in the browser, on phones and on desktop. Playing together is planned, not built yet.">
+<meta property="og:title" content="Spritemare: build a game in minutes">
+<meta property="og:description" content="Build a game in minutes and share it with your family. An AI Director, kits for many genres, and the look of a console era of your choice. Playing together is on the roadmap.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://spritemare.dev/">
 <meta property="og:image" content="https://spritemare.dev/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
 
 <header class="nav">
   <div class="wrap nav-in">
     <a class="brand" href="#top"><span class="logo" aria-hidden="true"></span>spritemare</a>
-    <nav>
-      <a href="#engine">Engine</a>
-      <a href="#ide">IDE</a>
+    <nav aria-label="Sections">
+      <a href="#games">Games</a>
+      <a href="#eras">Eras</a>
+      <a href="#director">Director</a>
       <a href="#kits">Kits</a>
-      <a href="#demos">Games</a>
-      <a href="#targets">Targets</a>
+      <a href="#engine">Engine</a>
+      <a href="#roadmap">Roadmap</a>
     </nav>
   </div>
 </header>
@@ -34,157 +35,84 @@
 
 <section class="hero">
   <div class="wrap hero-in">
-    <p class="eyebrow">Game engine &middot; AI-directed IDE</p>
-    <h1>Describe the game.<br><span class="grad" aria-hidden="true">Ship it to <span class="flip" id="flip">the web.</span></span><span class="sr-only">Ship it to the web, Dreamcast, macOS, Windows, Linux, SteamOS, PSX, PS3 or N64.</span></h1>
-    <p class="lead">Spritemare is an agent-first pipeline for making 2D and 3D games for <b>the web</b>, the <b>Sega Dreamcast</b>, <b>PlayStation&nbsp;3</b>, <b>Nintendo&nbsp;64</b> (2D, experimental) and desktop. Games are plain JSON, screenplay-style scripts and tiny C99 behaviors, checked by a deterministic CLI and edited through an IDE with an AI Director: native on macOS, with an early version for Windows.</p>
+    <p class="eyebrow">AI game maker &middot; engine &middot; editor</p>
+    <h1>Build a game in minutes.<br>Share it with your family.<br><span class="grad">Play together.</span></h1>
+    <p class="flipline" aria-hidden="true">Make a game for <span class="flip" id="flip">the family reunion.</span></p>
+    <p class="sr-only">Make a game for the family reunion, a birthday, game night, your class or your friends.</p>
+    <p class="lead">Spritemare is a game maker for people with something to share. Describe the game, and the AI Director builds it, checks it, runs its tests and plays it before it shows you the change. It is about creators sharing experiences: some games explode, others are just for people. Both are worth making. Made for designers with real ideas, and meant to be easy enough for a family.</p>
     <div class="btns">
-      <a class="btn" href="#ide">See the IDE</a>
-      <a class="btn alt" href="#demos">See the games</a>
+      <a class="btn" href="#games">See the games</a>
+      <a class="btn alt" href="https://polyculegames.com/brick-hazard/">Play one in your browser</a>
     </div>
+    <aside class="today" aria-label="Where Spritemare stands today">
+      <p><b>Where it stands today.</b> Making a game needs the desktop app (Mac, with an early Windows version) and your own AI access. Finished games run in the browser, with touch controls on phones, and on desktop; putting one on the web is done by hand. <b>Playing together is not built yet</b>, and neither are the hosted version, accounts, a share button or a gallery. They are plans: see <a href="#roadmap">where it's going</a>.</p>
+    </aside>
   </div>
   <div class="wrap hero-shot">
-    <figure class="shot frame">
-      <img src="img/ide/scene-editor.jpg" alt="Spritemare with the Wyrmsworn project open, showing the scene editor for the Gullhaven village map" width="1600" height="1224" fetchpriority="high">
-    </figure>
-    <p class="cap">Spritemare with <a href="https://polyculegames.com">Wyrmsworn</a> loaded: the village of Gullhaven in the scene editor.</p>
+    <div class="strip hd heroshots">
+      <img src="img/demos/rimriot_dunk.jpg" alt="Rim Riot: a player dunks on the arena court while the word SLAMMED flashes over a cheering crowd" width="960" height="540" fetchpriority="high">
+      <img src="img/demos/tension_lock.jpg" alt="Under Tension: a brass pin-tumbler lock being picked on a rooftop at night, with one pin set" width="960" height="540">
+      <img src="img/demos/brick_boss.jpg" alt="Brick Hazard: a first-person view of a purple horned alien in a suit, hit by a pistol shot in a gray corridor" width="960" height="540">
+      <img src="img/demos/tidehold_turn.jpg" alt="Tidehold: a hex island of fields, forests and hills with roads and hamlets, and a standings panel for four players" width="960" height="540">
+    </div>
+    <p class="cap">Four of the games made with Spritemare in December 2026: <a href="#rimriot">Rim Riot</a>, <a href="#tension">Under Tension</a>, <a href="#brick">Brick Hazard</a> and <a href="#tidehold">Tidehold</a>. Real frames, drawn by the engine.</p>
   </div>
 </section>
 
-<section id="engine">
+<section id="how">
   <div class="wrap">
-    <p class="eyebrow">The engine</p>
-    <h2>Built for an agent's feedback loop</h2>
-    <p class="sub">The engine core is genre-neutral. Genre systems come from kits, and a game is mostly tables.</p>
-    <div class="grid g3">
+    <p class="eyebrow">How it works today</p>
+    <h2>Say what you want. See it play.</h2>
+    <p class="sub">A game is mostly data: tables, maps, scenes and scripts written like screenplays. That is what lets an AI change it safely, and what lets you change it by hand.</p>
+    <div class="grid g4">
       <article class="card">
-        <h3>One content set, many targets</h3>
-        <p>The same game cooks into a Dreamcast pack, a PS3 pack (big-endian, RSX), an N64 ROM or a desktop preview, and the preview loads exactly the pack the console would get. Dreamcast is the default profile, so content is built to the strictest budget first and <code>cook</code> fails when a scene blows the RAM, VRAM, triangle, draw-call or sound-RAM budget.</p>
+        <h3>1. Describe it</h3>
+        <p>Ask the AI Director in plain language: a new level, a new character, a rule change, or a whole new kind of game. It works on a scratch copy, so nothing touches your game yet.</p>
       </article>
       <article class="card">
-        <h3>Every command returns a JSON report</h3>
-        <p>Diagnostics carry the file, line and path, and usually a suggested fix. <code>sim</code> and <code>test</code> are deterministic and headless, with scripted input and assertions on flags, vars, items, scene and entities, plus visual checks on the rendered frame.</p>
+        <h3>2. It checks its own work</h3>
+        <p>The Director validates the change, runs the game's tests, plays the result and looks at the picture. Then it shows you a diff to accept, reject or re-roll.</p>
       </article>
       <article class="card">
-        <h3>Dialogue and cutscenes as screenplays</h3>
-        <p><code>.sms</code> files compile to bytecode for a small VM with one blocking main thread and four background threads. Hook arguments are type-checked against your tables. A non-blocking <code>tween</code> command eases an entity to a spot, with easing, while the dialogue carries on, so characters can move during a conversation, and a <code>camera</code> command pans the view the same way.</p>
+        <h3>3. Shape it by hand</h3>
+        <p>Open the real game picture in the editor and drag things where you want them. Paint maps, edit tables, move a track's curve. Every genre gets these tools, including one made five minutes ago.</p>
       </article>
       <article class="card">
-        <h3>Kits with data contracts</h3>
-        <p>Nine kits (<code>jrpg</code>, <code>platformer</code>, <code>shmup2d</code>, <code>shmup3d</code>, <code>puzzle</code> and <code>tactics</code>, <code>wargame</code>, <code>racing</code> and <code>antigrav</code>) each ship a <code>kit.json</code> the validator enforces. The core stays out of the way.</p>
-      </article>
-      <article class="card">
-        <h3>Live reload that keeps your place</h3>
-        <p><code>run --hot</code> snapshots play state and <code>run --resume</code> relaunches in the same scene, spot, flags, vars and items.</p>
-      </article>
-      <article class="card">
-        <h3>Ships as well as previews</h3>
-        <p><code>package</code> builds Windows, macOS and Linux releases, with MSIX for the Microsoft Store, Developer ID signing and notarization, and signed auto-update on dev and stable channels.</p>
+        <h3>4. Share it</h3>
+        <p>The game builds to a folder any web host can serve, with touch controls on phones, and to Windows, Mac and Linux. Today that step is done by hand. A share button is <a href="#roadmap">planned</a>.</p>
       </article>
     </div>
-    <pre class="term" aria-label="Example commands"><span class="c"># validate, test headless, then play</span>
-<span class="p">$</span> spritemare validate -p mygame
-<span class="p">$</span> spritemare test -p mygame -t dreamcast -q
-<span class="p">$</span> spritemare test -p mygame -t ps3 -q
-<span class="p">$</span> spritemare sim -p mygame --scene scn_stage1 --frames 600 --screenshot out.png
-<span class="p">$</span> spritemare run -p mygame --hot</pre>
-  </div>
-</section>
 
-<section id="ide" class="alt">
-  <div class="wrap">
-    <p class="eyebrow">The IDE</p>
-    <h2>A game-aware Director, not a chat beside an editor</h2>
-    <p class="sub">Spritemare is a native SwiftUI app for macOS. An early Windows version carries the same Director, files, engine tasks and source control, comes with the engine inside, and updates itself. The screenshots below are a real project: <b>Wyrmsworn</b>, a sprite JRPG with 72 enemies and a 15-chapter story, open in the IDE.</p>
-
-    <div class="split">
-      <ul class="points">
-        <li><b>Patches, not guesses.</b> The Director proposes search/replace edits on a scratch copy, validates them (up to three automatic repair rounds), tests them, and shows a diff to Accept, Reject or Re-roll. Nothing touches your project until you accept.</li>
-        <li><b>It plays its own changes.</b> For anything visible in play it runs the scratch copy headless, takes a screenshot, reads back on-screen text, music, flags and entities, and fixes its edits before you see them.</li>
-        <li><b>It can change the engine</b> when content alone can't, or write a kit of your own. Those changes are saved inside the game as a patch on top of the stock engine, so they travel with the game's repository, show up as a list you can undo one by one, and never touch anyone else's game.</li>
-        <li><b>Generators stay in step.</b> If a change edits a script that generates scenes or tables, accepting it runs that script and merges its output with the edits already made by hand, so regenerating never throws work away.</li>
-        <li><b>Story-level checks.</b> Continuity finds dead flags, missing labels and quests that never start or finish across every script, and compares storyboards with what is actually implemented.</li>
-        <li><b>Balance check.</b> The game plays itself at several levels and shows, in a grid, what is won and lost and what changed since the baseline you saved, so a tuning change that breaks a boss is caught before a player finds it. Each kind of game names its own things: a role-playing game checks fights at party levels.</li>
-        <li><b>Steer it while it works.</b> A message sent mid-turn is picked up at its next step, and &#8984;&#8629; stops it and sends now. Task lists keep going until every step is done, and a meter shows how full the thread is. A test that was already failing before the change is named and set aside instead of derailing the turn.</li>
-        <li><b>Play from here.</b> After an accepted change it offers to start the game in the scene it edited, with the flags the story would have set by then. Pending changes to a scene are drawn over the map before you accept.</li>
-        <li><b>Your choice of model.</b> The Director runs on Claude Code, Codex CLI or Gemini, and can draw pictures in the chat and wire them into the game.</li>
-        <li><b>Round-trip-safe editors</b> for tables, scenes, maps, scripts and timelines that write back with the file's original key order, so diffs stay small.</li>
+    <div class="proof">
+      <p class="eyebrow">Look how fast</p>
+      <h3 class="gh">A new genre from one sentence</h3>
+      <p>The Director can write a whole new genre kit. In real runs in December 2026 it was asked for four, on four different games, with one sentence each:</p>
+      <ul class="facts runs">
+        <li><b>Pinball</b> (&ldquo;add a pinball kit with bumpers I can place&rdquo;): about 8 minutes. Ball, plunger, flippers, five bumpers and walls, with 19 handles to drag in the editor.</li>
+        <li><b>A rhythm game</b>: about 6 minutes.</li>
+        <li><b>A light gun gallery</b>: about 6 minutes.</li>
+        <li><b>A fishing minigame</b>: about 7 minutes.</li>
       </ul>
-      <figure class="shot frame tall">
-        <img src="img/ide/data-tables.jpg" alt="Spritemare showing the AI Director beside the Wyrmsworn enemies table with sprite thumbnails" width="1600" height="1224" loading="lazy">
-      </figure>
-    </div>
-
-    <h3 class="gh">Wyrmsworn, open in the IDE</h3>
-    <div class="gallery">
-      <figure class="shot frame">
-        <img src="img/ide/scene-editor.jpg" alt="Scene editor with the Gullhaven map, entities and triggers" width="1600" height="1224" loading="lazy">
-        <figcaption><b>Scene editor.</b> The tilemap drawn from its tileset, with draggable entities and triggers and an inspector.</figcaption>
-      </figure>
-      <figure class="shot frame">
-        <img class="keep-bottom" src="img/ide/motion.jpg" alt="Scene editor in Motion mode: a character's path across the Brinemarket map with numbered keyframes, and a strip of the script's dialogue with a lane of moves under it" width="1200" height="1190" loading="lazy">
-        <figcaption><b>Motion.</b> Scrub through a script&rsquo;s dialogue, drag a character to place it, move on and place it again. The numbered path is written as <code>tween</code> lines between the spoken lines, with a lane per character, undo, and existing <code>move</code> lines shown as keyframes you can drag. The camera gets keyframes too.</figcaption>
-      </figure>
-      <figure class="shot frame">
-        <img src="img/ide/assets.jpg" alt="Asset browser showing battle backdrops and an inspector" width="1600" height="1224" loading="lazy">
-        <figcaption><b>Assets.</b> Thumbnail grid, sidecar metadata, file info and &ldquo;Used by&rdquo; cross-references.</figcaption>
-      </figure>
-      <figure class="shot frame">
-        <img src="img/ide/scripts.jpg" alt="Script cards for a Wyrmsworn dialogue scene" width="1600" height="1224" loading="lazy">
-        <figcaption><b>Screenplay scripts.</b> Dialogue, commands as chips, and call links that jump across files.</figcaption>
-      </figure>
-      <figure class="shot frame">
-        <img src="img/ide/timeline.jpg" alt="Cutscene timeline with slides, fades and waits on a time axis" width="1600" height="1224" loading="lazy">
-        <figcaption><b>Cutscene timeline.</b> Slides, fades, waits, audio and character moves on a 60 fps time axis, with a lane for each character that moves and a stage you can drag them around.</figcaption>
-      </figure>
-      <figure class="shot frame">
-        <img src="img/ide/story-bible.jpg" alt="Story bible with chapter cards and status" width="1600" height="1224" loading="lazy">
-        <figcaption><b>Story bible and Plan.</b> Chapters with status, checked against the scripts that exist.</figcaption>
-      </figure>
-      <figure class="shot frame">
-        <img src="img/ide/balance.jpg" alt="Balance tab: a grid of the demo game's fights against party levels, green where won and red where lost, with the ones that changed since the baseline listed above" width="1600" height="1224" loading="lazy">
-        <figcaption><b>Balance.</b> The game plays itself at several levels and shows what got harder or easier since your saved baseline.</figcaption>
-      </figure>
-      <figure class="shot frame">
-        <img src="img/ide/characters.jpg" alt="Character profile page for the Acolyte with portrait and details" width="1600" height="1224" loading="lazy">
-        <figcaption><b>Characters.</b> Portraits, sprites and profiles, cross-linked from scripts.</figcaption>
-      </figure>
+      <p>All four passed their tests. These are early results, four runs and not a rate, and they still need polish: the rhythm game has chords that cannot be hit with real buttons and has no sound, the light gun game came out as a flat gallery when a 3D one was asked for, the fishing game's text is tiny, and none of the last three is wired into its game's menus yet. In the pinball run the AI loosened one of its own picture tests to pass and said so; a rule now forbids that. The pinball kit became <a href="#comet">Comet Alley</a>.</p>
     </div>
   </div>
 </section>
 
-<section id="kits">
-  <div class="wrap">
-    <p class="eyebrow">Kits</p>
-    <h2>Nine genre kits</h2>
-    <p class="sub">A kit is a genre system in portable C99 plus a <code>kit.json</code> data contract. You fill in tables; the validator checks them against the contract. The grid-battle kits share one core, and every kit runs on the Dreamcast budget. A game can also carry a kit of its own: it lives in the game's repository and is applied on top of the engine.</p>
-    <div class="grid g3">
-      <article class="card"><h3>tactics</h3><p>Grid battles with phases, counters, a weapon triangle, XP and levels, a persistent roster and rout, seize or boss objectives.</p></article>
-      <article class="card"><h3>wargame</h3><p>Funds, factories, city capture, nine unit types with damage tables, indirect fire, fog of war and a skirmish AI.</p></article>
-      <article class="card"><h3>racing</h3><p>Top-down racing on ASCII tile tracks: checkpoints, laps, surfaces that change grip and speed, boost pads and AI drivers.</p></article>
-      <article class="card"><h3>antigrav</h3><p>3D hover racing on banked spline ribbons: pads, weapons, shields, rival AI, chase camera and a minimap. Desktop, Dreamcast and PS3.</p></article>
-      <article class="card"><h3>jrpg</h3><p>Overworld, towns, dialogue, turn-based and auto battles, skills, items, shops, and a System menu with save and load. Enemies press harder when a fight is going too easily.</p></article>
-      <article class="card"><h3>platformer</h3><p>Tile-based platforming with enemies, hazards, pickups and per-level goals.</p></article>
-      <article class="card"><h3>shmup2d and shmup3d</h3><p>Scrolling shooters in 2D and low-poly 3D with bullet patterns, wave formations, weapons and bosses.</p></article>
-      <article class="card"><h3>puzzle</h3><p>Falling-tile word puzzler with chains, special tiles and a built-in dictionary.</p></article>
-    </div>
-  </div>
-</section>
-
-<section id="demos">
+<section id="games" class="alt">
   <div class="wrap">
     <p class="eyebrow">Games</p>
-    <h2>Nine games, one engine</h2>
-    <p class="sub">Wyrmsworn is our full-length JRPG. The other eight are demos, each a complete game made only of JSON tables, generated art and audio, and the engine's kits, with no game code. The demo shots are real frames rendered headless by the engine itself at 640&times;480 (the Dreamcast profile).</p>
+    <h2>Fourteen games, one engine</h2>
+    <p class="sub">Wyrmsworn is our full-length JRPG. Five more games were made in December 2026: Rim Riot, Under Tension, Brick Hazard and Comet Alley were each first built in a single working session and then given a look pass. The last eight are kit demos. Every picture is a real frame rendered by the engine.</p>
 
     <article class="demo">
       <div class="demo-text">
         <p class="tagline">Sprite JRPG &middot; <code>jrpg</code> kit &middot; flagship</p>
         <h3>WYRMSWORN</h3>
-        <p><i>The Ember of Ysmeir.</i> The world is built on the bones of dead gods, and someone is trying to wake one up. A full-length story with towns you can walk into, turn-based battles, a party, shops and cutscenes, all running on Spritemare and edited in the IDE above.</p>
+        <p><i>The Ember of Ysmeir.</i> The world is built on the bones of dead gods, and someone is trying to wake one up. A full-length story with towns you can walk into, turn-based battles, a party, shops and cutscenes, all running on Spritemare and edited in its editor.</p>
         <ul class="facts">
           <li>15 chapters of story, 72 enemies and a cast of characters, all plain JSON and screenplay scripts</li>
           <li>Pre-rendered sprites and painted tiles, with per-hero battle voices</li>
-          <li>Windows and Mac demo at <a href="https://polyculegames.com">polyculegames.com</a></li>
+          <li>Play the demo in a browser at <a href="https://polyculegames.com/play/">polyculegames.com/play</a>, or get the Windows and Mac demo at <a href="https://polyculegames.com">polyculegames.com</a></li>
         </ul>
       </div>
       <div class="strip wide">
@@ -195,11 +123,106 @@
       </div>
     </article>
 
+    <h3 class="gh band">Made in December 2026</h3>
+
+    <article class="demo" id="rimriot">
+      <div class="demo-text">
+        <p class="tagline">Arcade sports &middot; its own <code>hoops</code> kit &middot; PlayStation 3 style</p>
+        <h3>RIM RIOT</h3>
+        <p>2-on-2 arcade basketball with no fouls. Turbo, shoves, steals, blocks and big dunks, four short quarters, and a ladder of games across two courts with original teams.</p>
+        <ul class="facts">
+          <li>Three baskets in a row sets a player on fire; a dunk rattles the rim and pushes the camera in</li>
+          <li>Courts are tilemaps and the tournament is a table plus a script, so both are designed, not coded</li>
+          <li>13 scripted tests, including full games the computer plays against itself</li>
+        </ul>
+      </div>
+      <div class="strip three hd">
+        <img src="img/demos/rimriot_title.jpg" alt="Rim Riot title screen: the logo over a crowd, and a team card comparing two players' speed, shot, three, dunk and power" width="960" height="540" loading="lazy">
+        <img src="img/demos/rimriot_dunk.jpg" alt="Rim Riot: a dunk on the wooden arena court, the word SLAMMED and a plus two over the hoop" width="960" height="540" loading="lazy">
+        <img src="img/demos/rimriot_yard.jpg" alt="Rim Riot: the Yard, an asphalt street court, with a player on a hot streak scoring at the right hoop" width="960" height="540" loading="lazy">
+      </div>
+    </article>
+
+    <article class="demo" id="tension">
+      <div class="demo-text">
+        <p class="tagline">Dating sim &middot; <code>hacker</code> kit and its own <code>stage</code> kit &middot; PlayStation 3 style</p>
+        <h3>UNDER TENSION</h3>
+        <p>A lockpicking romance in four nights, rated PG-13: flirty, nothing explicit, everyone an adult. You run an all-night locksmith's, three people call in one evening, and every date turns on a lock.</p>
+        <ul class="facts">
+          <li>Pin-tumbler lockpicking by feel: find the pin that pushes back, ease it to the line, set it</li>
+          <li>Three people, four nights with two dates each, so you cannot see everyone twice; seven endings</li>
+          <li>24 scripted tests, some of which really pick a lock</li>
+        </ul>
+      </div>
+      <div class="strip three hd">
+        <img src="img/demos/tension_title.jpg" alt="Under Tension title screen: a keyhole in a full moon over a city at night" width="960" height="540" loading="lazy">
+        <img src="img/demos/tension_lock.jpg" alt="Under Tension: a brass lock with three spring pins, one glowing pink at the set line, beside a woman with a dark bob" width="960" height="540" loading="lazy">
+        <img src="img/demos/tension_date.jpg" alt="Under Tension: Margot on a rooftop under string lights, asking a question in a text box, with two hearts filled" width="960" height="540" loading="lazy">
+      </div>
+    </article>
+
+    <article class="demo" id="brick">
+      <div class="demo-text">
+        <p class="tagline">First-person shooter &middot; <code>fps</code> kit &middot; PlayStation 3 style</p>
+        <h3>BRICK HAZARD</h3>
+        <p><i>Eviction Notice.</i> Brick Hazard, building superintendent, has three floors of alien squatters and one eviction notice each. Keycards, secret walls, exploding barrels, three guns and a boss in a suit.</p>
+        <ul class="facts">
+          <li><a href="https://polyculegames.com/brick-hazard/">Play it in your browser</a>; touch controls appear on phones. That copy is published by hand, so it can be older than these pictures</li>
+          <li>Textured walls, floors and ceilings, rooms up to four stories tall, open sky, lamps that light a room</li>
+          <li>No game code: maps, tables, scripts and generated art. A bot plays the whole game in one of its tests</li>
+        </ul>
+      </div>
+      <div class="strip three hd">
+        <img src="img/demos/brick_title.jpg" alt="Brick Hazard title screen: the logo with an Eviction Notice stamp over a brick corridor with small aliens" width="960" height="540" loading="lazy">
+        <img src="img/demos/brick_lobby.jpg" alt="Brick Hazard: firing a pistol at a green alien beside a glowing lamp post in a brick-walled lobby" width="960" height="540" loading="lazy">
+        <img src="img/demos/brick_boss.jpg" alt="Brick Hazard: a large purple horned alien in a brown suit, close up, in a gray paneled corridor" width="960" height="540" loading="lazy">
+      </div>
+    </article>
+
+    <article class="demo" id="comet">
+      <div class="demo-text">
+        <p class="tagline">Pinball &middot; a <code>pinball</code> kit the Director wrote</p>
+        <h3>COMET ALLEY</h3>
+        <p>A pinball table among the stars. Pull the plunger and let go, keep the ball up with two flippers, and light the bumpers. The kit under it was written by the AI Director from one sentence; the table's look was polished afterward.</p>
+        <ul class="facts">
+          <li>Bumpers, walls, flippers and the ball start are all things you drag in the editor</li>
+          <li>Three balls, a plunger you pull, score pops on every hit</li>
+          <li>6 scripted tests. Small and early: one table</li>
+        </ul>
+      </div>
+      <div class="strip three soft">
+        <img src="img/demos/comet_title.jpg" alt="Comet Alley title over the pinball table, with the prompt to hold and release to pull the plunger" width="800" height="600" loading="lazy">
+        <img src="img/demos/comet_bumpers.jpg" alt="Comet Alley: the ball between three red bumpers, one lit gold, with plus 100 scores above them" width="800" height="600" loading="lazy">
+        <img src="img/demos/comet_hit.jpg" alt="Comet Alley: the ball striking the upper left bumper, which flashes gold, above two orange flippers" width="800" height="600" loading="lazy">
+      </div>
+    </article>
+
+    <article class="demo" id="tidehold">
+      <div class="demo-text">
+        <p class="tagline">Board game &middot; its own <code>hexisle</code> kit &middot; PlayStation 3 style</p>
+        <h3>TIDEHOLD</h3>
+        <p>Settle a hex island. Roll two dice, collect what your tiles yield, build roads, hamlets and towns, trade with the bank, the harbors and your rivals, and reach ten points before three computer players do.</p>
+        <ul class="facts">
+          <li>A new island is dealt every game; a storm shuts a tile down on a seven</li>
+          <li>Rivals offer and accept trades, and a second seat can be human on the same controller</li>
+          <li>The whole game is one kit that lives in the game's own folder. Not in yet: save and continue, music</li>
+        </ul>
+      </div>
+      <div class="strip three hd">
+        <img src="img/demos/tidehold_title.jpg" alt="Tidehold title screen: a small cluster of hex tiles on a blue sea" width="960" height="540" loading="lazy">
+        <img src="img/demos/tidehold_turn.jpg" alt="Tidehold: the island of numbered hex tiles with four players' hamlets and roads, a dice roll of eleven and a build menu" width="960" height="540" loading="lazy">
+        <img src="img/demos/tidehold_rivals.jpg" alt="Tidehold: a rival taking a turn, with the standings, building costs and a log of trades" width="960" height="540" loading="lazy">
+      </div>
+    </article>
+
+    <h3 class="gh band">Kit demos</h3>
+    <p class="sub">Each is a complete small game made only of tables, generated art and audio, and one of the engine's kits, with no game code. These shots are 640&times;480, the Dreamcast style. Their look is being reworked and the pictures will be refreshed.</p>
+
     <article class="demo">
       <div class="demo-text">
         <p class="tagline">Tactics RPG &middot; <code>tactics</code> kit</p>
         <h3>EMBERLINE</h3>
-        <p>A grid-based tactics game in the Fire Emblem mould. Move your squad across the ford, mind the weapon triangle, and carry your veterans from one battle into the next.</p>
+        <p>A grid tactics game. Move your squad across the ford, mind the weapon triangle, and carry your veterans from one battle into the next.</p>
         <ul class="facts">
           <li>Player and enemy phases, counterattacks, a damage forecast</li>
           <li>Sword, axe, lance, bow and magic with a weapon triangle, XP and level-ups</li>
@@ -217,10 +240,10 @@
       <div class="demo-text">
         <p class="tagline">Strategy &middot; <code>wargame</code> kit</p>
         <h3>IRON FRONT</h3>
-        <p>A turn-based battle game in the Advance Wars mould. Build units at factories, capture cities for income, and push on the enemy HQ, with a night-raid map fought in the fog.</p>
+        <p>A turn-based game of two armies. Build units at factories, capture cities for income, and push on the enemy headquarters, with a night-raid map fought in the fog.</p>
         <ul class="facts">
           <li>Nine unit types: infantry, mech, recon, tanks, artillery, anti-air, copter, fighter and bomber</li>
-          <li>Funds, factory builds, city capture and terrain defence stars</li>
+          <li>Funds, factory builds, city capture and terrain defense stars</li>
           <li>Fog of war: you only see what your units see</li>
         </ul>
       </div>
@@ -235,11 +258,11 @@
       <div class="demo-text">
         <p class="tagline">Racing &middot; <code>racing</code> kit</p>
         <h3>GRIDLOCK</h3>
-        <p>A top-down racer on tile tracks drawn as ASCII maps. Kerbs, striped grass, barriers, boost chevrons and oil slicks, with three rivals who steer around the loop and fight you for position.</p>
+        <p>A top-down racer on tile tracks drawn as text maps. Curbs, striped grass, barriers, boost chevrons and oil slicks, with three rivals who steer around the loop and fight you for position.</p>
         <ul class="facts">
           <li>Tracks are plain text in a table: edit the map and the loop changes</li>
           <li>Boost and oil surfaces, checkpoints, laps, positions and best-lap times</li>
-          <li>AI drivers that probe for walls and recover when stuck</li>
+          <li>Computer drivers that probe for walls and recover when stuck</li>
         </ul>
       </div>
       <div class="strip three">
@@ -253,11 +276,11 @@
       <div class="demo-text">
         <p class="tagline">3D anti-gravity racing &middot; <code>antigrav</code> kit</p>
         <h3>SKYWAKE</h3>
-        <p>A WipEout-style hover racer. Banked ribbon tracks rise and fall through space, ships slide through the corners, and weapon pads hand out turbo, missiles, mines and repairs.</p>
+        <p>A hover racer. Banked ribbon tracks rise and fall through space, ships slide through the corners, and weapon pads hand out turbo, missiles, mines and repairs.</p>
         <ul class="facts">
-          <li>Tracks are spline control points with width and banking; the ribbon mesh is built from the same points</li>
+          <li>Tracks are curve points with width and banking; the ribbon is built from the same points</li>
           <li>Boost and weapon pads, shields, rail bounces, a speed-reactive chase camera and a minimap</li>
-          <li>Four ships and AI rivals with skill levels, on Dreamcast-budget meshes under 2,400 triangles</li>
+          <li>Four ships and computer rivals with skill levels, on meshes under 2,400 triangles</li>
         </ul>
       </div>
       <div class="strip three">
@@ -343,19 +366,233 @@
   </div>
 </section>
 
-<section id="targets" class="alt">
+<section id="eras">
   <div class="wrap">
-    <p class="eyebrow">Targets</p>
-    <h2>Retro hardware, modern workflow</h2>
+    <p class="eyebrow">Era styles</p>
+    <h2>Pick an era. Get its style.</h2>
+    <p class="sub">A maker picks an era and gets its look and its limits: the resolution, colors, polygon and memory budgets of a game from that time. The limits are the point. They make a small game look deliberate, and they keep a first-time maker from drowning in choices. Spritemare will not chase current-generation console graphics.</p>
+    <div class="grid g4">
+      <article class="card era"><p class="pill ok">Working</p><h3>Dreamcast style</h3><p>640&times;480, 16 MB of memory, 4 MB of textures. The strictest of the working styles: the eight kit demos all fit inside it.</p></article>
+      <article class="card era"><p class="pill ok">Working</p><h3>PlayStation 3 style</h3><p>1280&times;720 with full-color textures. Rim Riot, Under Tension, Brick Hazard and Tidehold are made in it.</p></article>
+      <article class="card era"><p class="pill early">Earlier stage</p><h3>PlayStation 1 style</h3><p>2D games only so far, with that machine's small texture memory. Opt-in and experimental.</p></article>
+      <article class="card era"><p class="pill early">Earlier stage</p><h3>Nintendo 64 style</h3><p>2D games only so far, inside 4 MB of memory. Opt-in and experimental.</p></article>
+    </div>
+    <div class="split even">
+      <div>
+        <h3 class="gh">Played on what people have</h3>
+        <p class="body">Whatever era a game is styled after, it goes out to modern platforms: the web, phones (in the browser, with on-screen controls) and Windows, Mac and Linux. Two games are live in a browser today: <a href="https://polyculegames.com/brick-hazard/">Brick Hazard</a> and <a href="https://polyculegames.com/play/">Wyrmsworn</a>.</p>
+      </div>
+      <div>
+        <h3 class="gh">Why the styles are authentic</h3>
+        <p class="body">The engine also builds for the real Dreamcast and PlayStation 3, and those builds have run on real hardware: a Dreamcast booting a game from a burned CD-R, and a PlayStation 3. When a scene goes over an era's budget, the build fails, the same as it would for the console. The console toolchains are described under <a href="#targets">build targets</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="director" class="alt">
+  <div class="wrap">
+    <p class="eyebrow">The Director and the editor</p>
+    <h2>An AI that knows it is making a game</h2>
+    <p class="sub">The desktop app is a native Mac app, with an early Windows version that carries the same Director, files, engine tasks and source control. The Director runs on AI access you bring: Claude Code, Codex CLI, Gemini CLI or a local model server.</p>
+
+    <div class="split">
+      <ul class="points">
+        <li><b>Patches, not guesses.</b> The Director edits a scratch copy, validates it (with up to three automatic repair rounds), runs the tests, and shows a diff to Accept, Reject or Re-roll. Nothing touches your project until you accept.</li>
+        <li><b>It plays its own changes.</b> For anything visible in play it runs the scratch copy, takes a screenshot, reads back on-screen text, music, flags and characters, and fixes its edits before you see them.</li>
+        <li><b>It can write a new genre.</b> Ask for a kit the engine does not have. The Director writes it, checks its shape, builds it and draws an editor picture of it before proposing. The new kit lives inside your game. It may not loosen a test to make it pass.</li>
+        <li><b>Kits describe themselves to the editor.</b> Each kit says what can be placed, dragged and painted, so a new genre is editable by hand at once, with no change to the app.</li>
+        <li><b>The Game view.</b> The real engine picture inside the editor, with grab handles on everything a kit says you can move: positions, map cells, grid cells, 3D points. Pan, zoom, orbit, scrub time, reroll the seed.</li>
+        <li><b>Tools that follow the genre.</b> A grid painter, shapes (circle, box, segment, polygon), a path editor for tracks and curves, and for first-person maps an instant 3D view with a story switcher for floors, walls and ceilings.</li>
+        <li><b>Mistakes underlined as you type.</b> Bad JSON and bad data (an unknown column, a wrong type, a value out of range) are underlined at once. Format File tidies the file in its own layout, Format on Save is there if you want it, and Check Whole Project lists every problem in one place.</li>
+        <li><b>Targets and memory budget.</b> Tick the places a game ships to and see a check or an X for each, with the engine's reasons. A budget meter warns when the game goes over the era's memory.</li>
+        <li><b>Tools for long games.</b> A story bible and plan, continuity checks that find dead flags and quests that never finish, a balance check where the game plays itself, a cutscene timeline, and Motion for moving characters and the camera through a conversation.</li>
+        <li><b>Round-trip-safe editors</b> for tables, scenes, maps and scripts that write files back in their original order, so changes stay small and readable.</li>
+      </ul>
+      <figure class="shot frame tall">
+        <img src="img/ide/data-tables.jpg" alt="Spritemare showing the AI Director beside the Wyrmsworn enemies table with sprite thumbnails" width="1600" height="1224" loading="lazy">
+      </figure>
+    </div>
+
+    <h3 class="gh">New in the editor</h3>
+    <div class="gallery">
+      <figure class="shot frame">
+        <img class="keep-right" src="img/ide/game-view-3d.jpg" alt="Brick Hazard's lobby map in the editor beside an instant 3D view and the engine's own first-person picture, with a Story 1 to 4 picker and a palette of wall tiles" width="1600" height="1024" loading="lazy">
+        <figcaption><b>Game view, 3D view and stories.</b> A first-person map with the quick 3D view and the engine's real picture side by side. The story picker switches between floors of a tall room.</figcaption>
+      </figure>
+      <figure class="shot frame">
+        <img class="keep-right" src="img/ide/kit-handles.jpg" alt="A pinball table in the editor: an outline of walls, bumpers and flippers on the left and the engine's picture on the right with a small box on every point that can be dragged" width="1600" height="1024" loading="lazy">
+        <figcaption><b>A kit the Director wrote, editable at once.</b> The first pinball kit, minutes old and before any polish: walls, bumpers and flippers already have handles to drag.</figcaption>
+      </figure>
+      <figure class="shot frame">
+        <img class="keep-right" src="img/ide/grid-painter.jpg" alt="The grid painter on a tactics battle: a palette of plain, forest, mountain, water, wall, fort and road, and a battle map with unit markers" width="1600" height="1024" loading="lazy">
+        <figcaption><b>Grid painter.</b> Paint a battle map with the terrain a kit defines, and place its units on the same grid.</figcaption>
+      </figure>
+      <figure class="shot frame">
+        <img class="keep-right" src="img/ide/path-editor.jpg" alt="The path editor on a hover-racing track: a loop of thirty numbered points seen from above, a height profile along the track, and fields for one point's position, width and banking" width="1600" height="1024" loading="lazy">
+        <figcaption><b>Path editor.</b> A race track as points on a curve, with its height profile underneath. Any kit with a path gets it.</figcaption>
+      </figure>
+      <figure class="shot frame">
+        <img class="keep-right" src="img/ide/problems-typing.jpg" alt="A game file with a stray comma underlined and a Problems list that reads: a comma before a closing brace with nothing after it, line 91" width="1600" height="1024" loading="lazy">
+        <figcaption><b>Problems as you type.</b> A stray comma is underlined the moment it is pasted, and the app says plainly that nothing can be played until it is fixed.</figcaption>
+      </figure>
+      <figure class="shot frame">
+        <img class="keep-right" src="img/ide/check-project.jpg" alt="An items table with three mistakes underlined and a Problems list for 26 checked files, including: powr is not a column of items, did you mean power" width="1600" height="1024" loading="lazy">
+        <figcaption><b>Check Whole Project.</b> Every file checked into one list, with a suggestion where there is one.</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="gh second">Wyrmsworn, open in the editor</h3>
+    <div class="gallery">
+      <figure class="shot frame">
+        <img src="img/ide/scene-editor.jpg" alt="Scene editor with the Gullhaven map, entities and triggers" width="1600" height="1224" loading="lazy">
+        <figcaption><b>Scene editor.</b> The tilemap drawn from its tileset, with draggable entities and triggers and an inspector.</figcaption>
+      </figure>
+      <figure class="shot frame">
+        <img class="keep-bottom" src="img/ide/motion.jpg" alt="Scene editor in Motion mode: a character's path across the Brinemarket map with numbered keyframes, and a strip of the script's dialogue with a lane of moves under it" width="1200" height="1190" loading="lazy">
+        <figcaption><b>Motion.</b> Scrub through a script&rsquo;s dialogue, drag a character to place it, move on and place it again. The camera gets keyframes too, and can follow a character.</figcaption>
+      </figure>
+      <figure class="shot frame">
+        <img src="img/ide/assets.jpg" alt="Asset browser showing battle backdrops and an inspector" width="1600" height="1224" loading="lazy">
+        <figcaption><b>Assets.</b> Thumbnail grid, file info and &ldquo;Used by&rdquo; cross-references.</figcaption>
+      </figure>
+      <figure class="shot frame">
+        <img src="img/ide/scripts.jpg" alt="Script cards for a Wyrmsworn dialogue scene" width="1600" height="1224" loading="lazy">
+        <figcaption><b>Screenplay scripts.</b> Dialogue, commands as chips, and call links that jump across files.</figcaption>
+      </figure>
+      <figure class="shot frame">
+        <img src="img/ide/timeline.jpg" alt="Cutscene timeline with slides, fades and waits on a time axis" width="1600" height="1224" loading="lazy">
+        <figcaption><b>Cutscene timeline.</b> Slides, fades, waits, audio and character moves on a time axis, with a lane for each character that moves.</figcaption>
+      </figure>
+      <figure class="shot frame">
+        <img src="img/ide/story-bible.jpg" alt="Story bible with chapter cards and status" width="1600" height="1224" loading="lazy">
+        <figcaption><b>Story bible and Plan.</b> Chapters with status, checked against the scripts that exist.</figcaption>
+      </figure>
+      <figure class="shot frame">
+        <img src="img/ide/balance.jpg" alt="Balance tab: a grid of the demo game's fights against party levels, green where won and red where lost, with the ones that changed since the baseline listed above" width="1600" height="1224" loading="lazy">
+        <figcaption><b>Balance.</b> The game plays itself at several levels and shows what got harder or easier since your saved baseline. For role-playing games today.</figcaption>
+      </figure>
+      <figure class="shot frame">
+        <img src="img/ide/characters.jpg" alt="Character profile page for the Acolyte with portrait and details" width="1600" height="1224" loading="lazy">
+        <figcaption><b>Characters.</b> Portraits, sprites and profiles, cross-linked from scripts.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="kits">
+  <div class="wrap">
+    <p class="eyebrow">Kits</p>
+    <h2>Ten genre kits, and room for yours</h2>
+    <p class="sub">A kit is one genre's rules, written once, plus a description of its data. You fill in tables and maps; the engine checks them against the kit. Because games are built from kits, they stay structured enough to grow into full-length games.</p>
     <div class="grid g3">
-      <article class="card"><h3>Sega Dreamcast</h3><p>KallistiOS backend in Docker. Builds a <code>.cdi</code>. The strictest content profile and the default.</p></article>
-      <article class="card"><h3>PlayStation (PSX)</h3><p>PSn00bSDK backend in Docker for 2D games, builds a <code>.bin/.cue</code> disc image. Opt-in with <code>-t psx</code>.</p></article>
-      <article class="card"><h3>PlayStation 3</h3><p>PSL1GHT backend with the RSX renderer, big-endian packs, builds a <code>.pkg</code>. Runs on real hardware.</p></article>
-      <article class="card"><h3>Nintendo 64</h3><p>libdragon backend for 2D games: RDP sprites with real alpha, builds a <code>.z64</code> ROM. Experimental: not yet run on hardware.</p></article>
-      <article class="card"><h3>macOS</h3><p>SDL2 and OpenGL desktop build. Fast preview, plus signed release packaging with auto-update.</p></article>
-      <article class="card"><h3>Windows</h3><p>SDL2 and OpenGL desktop build, so the same pack you cook for a console runs on Windows. The engine's command line runs natively on Windows too.</p></article>
-      <article class="card"><h3>Linux &amp; SteamOS</h3><p>SDL2 and OpenGL desktop build for Linux, including SteamOS.</p></article>
-      <article class="card"><h3>Web</h3><p>WebAssembly and WebGL&nbsp;2 build through Emscripten. <code>build --wasm</code> makes a folder any static web host can serve, with saves kept in the browser and on-screen controls on phones. New and experimental.</p></article>
+      <article class="card"><h3>jrpg</h3><p>Overworld, towns, dialogue, random encounters, turn-based and auto battles, a party with levels, items, equipment, shops, and a menu with save and load.</p></article>
+      <article class="card"><h3>platformer</h3><p>Tight run and jump physics with coyote time and double jump, collectibles, keys and doors, power-ups, many kinds of enemy and platform, and a boss.</p></article>
+      <article class="card"><h3>shmup2d and shmup3d</h3><p>Scrolling shooters, top-down in 2D or on rails in low-poly 3D, on one shared core: weapon upgrades, fire patterns, timed waves, multi-phase bosses and chain scoring.</p></article>
+      <article class="card"><h3>fps</h3><p>A first-person shooter on a tile grid: textured walls, floors and ceilings, rooms up to four stories tall, open sky, sliding doors, monsters that hear and chase, pickups and secrets.</p></article>
+      <article class="card"><h3>tactics</h3><p>Grid battles with classes and levels, terrain, melee and ranged attacks with counters, player and enemy phases, and rout, seize or boss objectives.</p></article>
+      <article class="card"><h3>wargame</h3><p>Two armies with funds, factories and city capture, unit types with damage tables, indirect fire, fog of war and a computer commander.</p></article>
+      <article class="card"><h3>racing</h3><p>Top-down racing on tile tracks: checkpoints and laps, surfaces that change grip and speed, boost pads, oil and computer drivers.</p></article>
+      <article class="card"><h3>antigrav</h3><p>3D hover racing on banked ribbon tracks: boost and weapon pads, shields, rivals, a chase camera and a minimap.</p></article>
+      <article class="card"><h3>puzzle</h3><p>A falling-tile word puzzler with a dictionary, special tiles, per-round rules, a creeping ink hazard and a built-in solver for hints.</p></article>
+      <article class="card"><h3>Add-ons for any genre</h3><p><code>hacker</code> (lockpicking and hacking minigames drawn without art), <code>slides</code> (full-screen story pictures), <code>weather</code> (gloom and rain) and <code>areas</code> (a name banner on entering a place).</p></article>
+      <article class="card"><h3>A kit of your own</h3><p>A game can carry its own kit in its own folder. Rim Riot's <code>hoops</code>, Under Tension's <code>stage</code>, Tidehold's <code>hexisle</code> and Comet Alley's <code>pinball</code> are all made this way.</p></article>
+      <article class="card"><h3>Start from the template</h3><p><code>new-kit</code> copies the smallest complete kit into your game, with starter tables, a scene and tests. It is where the Director starts when you ask for a new genre.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="engine" class="alt">
+  <div class="wrap">
+    <p class="eyebrow">For developers</p>
+    <h2>The engine underneath</h2>
+    <p class="sub">A genre-neutral C99 core, kits on top, and a command line built for an agent's feedback loop. Everything the Director does, you can do from a terminal.</p>
+    <div class="grid g3">
+      <article class="card">
+        <h3>Every command returns a JSON report</h3>
+        <p>Diagnostics carry the file, line and path, and usually a suggested fix. <code>sim</code> and <code>test</code> are deterministic and headless, with scripted input and assertions on flags, vars, items, scene and entities, plus visual checks on the rendered frame.</p>
+      </article>
+      <article class="card">
+        <h3>Budgets that fail the build</h3>
+        <p>A profile is a set of real limits. <code>cook</code> fails when a scene goes over its memory, texture, triangle, draw-call or sound budget, so a game in an era's style behaves like one wherever it runs.</p>
+      </article>
+      <article class="card">
+        <h3>Dialogue and cutscenes as screenplays</h3>
+        <p><code>.sms</code> files compile to bytecode for a small VM. Hook arguments are type-checked against your tables. <code>tween</code> glides a character while the dialogue carries on, and <code>camera</code> pans, zooms, shakes and follows.</p>
+      </article>
+      <article class="card">
+        <h3>Free-corner textured quads</h3>
+        <p>One drawing primitive for rotated sprites, lines and gradients, on every backend. Rim Riot's rolling ball and Brick Hazard's smooth floors are drawn with it.</p>
+      </article>
+      <article class="card">
+        <h3>A UI theme hook</h3>
+        <p>A kit can restyle the engine's text boxes, choices and menus, or draw the box itself. Under Tension uses it for its own look.</p>
+      </article>
+      <article class="card">
+        <h3>Web build with touch controls</h3>
+        <p><code>build --wasm</code> makes a folder any static web host can serve (WebAssembly and WebGL&nbsp;2), with saves kept in the browser and on-screen controls on phones. <code>test --wasm</code> runs a game's tests against it in a headless browser.</p>
+      </article>
+      <article class="card">
+        <h3>Frame-sequence capture</h3>
+        <p>A still does not show motion. <code>sim --screenshot-every N</code> saves a run of frames, so an agent or a person can judge an animation, not just a pose.</p>
+      </article>
+      <article class="card">
+        <h3>Live reload that keeps your place</h3>
+        <p><code>run --hot</code> snapshots play state and <code>run --resume</code> relaunches in the same scene, spot, flags, vars and items.</p>
+      </article>
+      <article class="card">
+        <h3>Ships as well as previews</h3>
+        <p><code>package</code> builds Windows, macOS and Linux releases, with MSIX for the Microsoft Store, Developer ID signing and notarization, and signed auto-update on dev and stable channels.</p>
+      </article>
+    </div>
+    <pre class="term" aria-label="Example commands"><span class="c"># validate, test headless, look at it, then play</span>
+<span class="p">$</span> spritemare validate -p mygame
+<span class="p">$</span> spritemare test -p mygame -t dreamcast -q
+<span class="p">$</span> spritemare test -p mygame -t ps3 -q
+<span class="p">$</span> spritemare sim -p mygame --scene scn_stage1 --frames 600 --screenshot out.png
+<span class="p">$</span> spritemare build -p mygame --wasm
+<span class="p">$</span> spritemare run -p mygame --hot</pre>
+
+    <div id="targets" class="anchor">
+      <h3 class="gh second">Build targets: where a game runs, and the proof behind the styles</h3>
+      <p class="sub">Games go out to the web and desktop. The console toolchains are real and stay: they are what keeps each era's limits honest, and they are there for developers who want a disc or a package for the machine itself.</p>
+      <div class="grid g3">
+        <article class="card"><h3>Web</h3><p>WebAssembly and WebGL&nbsp;2 through Emscripten, with touch controls on phones. Two games are live this way.</p></article>
+        <article class="card"><h3>macOS</h3><p>SDL2 and OpenGL desktop build. Fast preview, plus signed release packaging with auto-update.</p></article>
+        <article class="card"><h3>Windows</h3><p>SDL2 and OpenGL desktop build. The engine's command line runs natively on Windows too.</p></article>
+        <article class="card"><h3>Linux &amp; SteamOS</h3><p>SDL2 and OpenGL desktop build for Linux, including SteamOS.</p></article>
+        <article class="card"><h3>Sega Dreamcast</h3><p>KallistiOS backend in Docker; builds a <code>.cdi</code>. Has run on real hardware from a burned CD-R (one 2D game on one console; 3D on hardware is untested).</p></article>
+        <article class="card"><h3>PlayStation 3</h3><p>PSL1GHT backend with the RSX renderer and big-endian packs; builds a <code>.pkg</code>. Runs on real hardware.</p></article>
+        <article class="card"><h3>PlayStation (PSX)</h3><p>PSn00bSDK backend for 2D games; packages a <code>.bin/.cue</code> disc image. Experimental: not yet run on an emulator or hardware.</p></article>
+        <article class="card"><h3>Nintendo 64</h3><p>libdragon backend for 2D games; packages a <code>.z64</code> ROM. Experimental: not yet run on an emulator or hardware.</p></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="roadmap">
+  <div class="wrap">
+    <p class="eyebrow">Where it's going</p>
+    <h2>Planned, not built yet</h2>
+    <p class="sub">Nothing in this section exists today. These are plans, with rough timing that may change. Today's product is the desktop app, your own AI access, and games you publish by hand.</p>
+    <div class="grid g3">
+      <article class="card plan"><p class="pill">Planned &middot; 2027</p><h3>A hosted version in the browser</h3><p>Make a game with nothing to install and no AI account of your own to set up: the AI is included, and the setup is hidden for people who are not developers.</p></article>
+      <article class="card plan"><p class="pill">Planned &middot; 2027</p><h3>Accounts and a share button</h3><p>Every game gets a web address without hand work, so you can send it to the people it was made for.</p></article>
+      <article class="card plan"><p class="pill">Planned &middot; 2027</p><h3>Remix</h3><p>Start from someone's game and make it yours.</p></article>
+      <article class="card plan"><p class="pill">Planned &middot; 2027</p><h3>A public gallery</h3><p>A place to publish a game for anyone, where a game can find a large audience.</p></article>
+      <article class="card plan"><p class="pill">Planned &middot; late 2027, then 2028</p><h3>Play together</h3><p>Private rooms joined by a link, with people you know. Turn-based and party games first, real-time games later. Not matchmaking with strangers. The engine has no networking today, so none of this works yet.</p></article>
+      <article class="card plan"><p class="pill">Planned</p><h3>More kits and more era styles</h3><p>Touch controls for every kit, more kits, more era styles, and sound and music generation in the product.</p></article>
+    </div>
+
+    <div class="split even two-kinds">
+      <div>
+        <h3 class="gh">Games for people</h3>
+        <p class="body">A game for the family reunion, a birthday, a class or a group of friends. The players are people the maker knows, and the game does not need to be a hit to be worth making. You can make one today; sharing it takes hand work until the share button exists.</p>
+      </div>
+      <div>
+        <h3 class="gh">Games for everyone <span class="pill inline">Planned</span></h3>
+        <p class="body">Some games explode. The public gallery is where a game made for a few people could find many more. Every gallery game starts as someone's game for people they know. Both kinds run on the same engine.</p>
+      </div>
     </div>
     <p class="note">Spritemare is built by <a href="https://polyculegames.com">Polycule Games</a>, who also make Wyrmsworn.</p>
   </div>
@@ -377,7 +614,7 @@
   function close(){lb.hidden=true;im.removeAttribute('src');}
   document.addEventListener('click',function(e){
     var t=e.target;
-    if(t.tagName==='IMG'&&t.closest('.shot,.strip')){im.src=t.src;im.alt=t.alt;im.className=(t.closest('.strip')&&!t.closest('.wide'))?'px':'';lb.hidden=false;}
+    if(t.tagName==='IMG'&&t.closest('.shot,.strip')){im.src=t.src;im.alt=t.alt;im.className=(t.closest('.strip')&&!t.closest('.wide,.hd,.soft'))?'px':'';lb.hidden=false;}
     else if(lb.contains(t)){close();}
   });
   document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
@@ -385,7 +622,7 @@
 (function(){
   var el=document.getElementById('flip');
   if(!el||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-  var words=['the web.','Dreamcast.','macOS.','Windows.','Linux.','SteamOS.','PSX.','PS3.','N64.'],i=0;
+  var words=['the family reunion.','a birthday.','game night.','your class.','your friends.'],i=0;
   setInterval(function(){
     el.classList.add('out');
     setTimeout(function(){i=(i+1)%words.length;el.textContent=words[i];el.classList.remove('out');},350);

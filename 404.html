@@ -3,254 +3,41 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Spritemare: an agent-first game engine and IDE for Dreamcast, PS3 and desktop</title>
-<meta name="description" content="Spritemare is a data-driven game engine with a deterministic CLI, and an AI-directed macOS IDE. Build 2D and 3D games for Dreamcast, PlayStation 3 and desktop from JSON, screenplays and small C99 behaviors.">
-<meta property="og:title" content="Spritemare">
-<meta property="og:description" content="An agent-first game engine and IDE for Dreamcast, PS3 and desktop.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://spritemare.dev/">
-<meta property="og:image" content="https://spritemare.dev/img/og.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="img/favicon.png">
-<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=6">
+<title>Page not found: Spritemare</title>
+<meta name="description" content="That page is not here. Spritemare is an AI game maker: build a game in minutes and share it with your family.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="/img/favicon.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css?v=7">
 </head>
 <body>
 
 <header class="nav">
   <div class="wrap nav-in">
-    <a class="brand" href="#top"><span class="logo" aria-hidden="true"></span>spritemare</a>
-    <nav>
-      <a href="#engine">Engine</a>
-      <a href="#ide">IDE</a>
-      <a href="#demos">Games</a>
-      <a href="#targets">Targets</a>
+    <a class="brand" href="/"><span class="logo" aria-hidden="true"></span>spritemare</a>
+    <nav aria-label="Sections">
+      <a href="/#games">Games</a>
+      <a href="/#eras">Eras</a>
+      <a href="/#director">Director</a>
+      <a href="/#kits">Kits</a>
+      <a href="/#engine">Engine</a>
+      <a href="/#roadmap">Roadmap</a>
     </nav>
   </div>
 </header>
 
 <main id="top">
-
 <section class="hero">
   <div class="wrap hero-in">
-    <p class="eyebrow">Game engine &middot; AI-directed IDE</p>
-    <h1>Describe the game.<br><span class="grad">Ship it to a Dreamcast.</span></h1>
-    <p class="lead">Spritemare is an agent-first pipeline for making 2D and 3D games for the <b>Sega Dreamcast</b>, <b>PlayStation&nbsp;3</b> and desktop. Games are plain JSON, screenplay-style scripts and tiny C99 behaviors, checked by a deterministic CLI and edited through a native macOS IDE with an AI Director.</p>
+    <p class="eyebrow">404 &middot; page not found</p>
+    <h1>That page is not here.<br><span class="grad">The games are.</span></h1>
+    <p class="lead">Spritemare is a game maker for people with something to share: build a game in minutes and share it with your family. Playing together is planned, not built yet.</p>
     <div class="btns">
-      <a class="btn" href="#ide">See the IDE</a>
-      <a class="btn alt" href="#demos">See the games</a>
-    </div>
-  </div>
-  <div class="wrap hero-shot">
-    <figure class="shot frame">
-      <img src="img/ide/scene-editor.jpg" alt="Spritemare with the Wyrmsworn project open, showing the scene editor for the Gullhaven village map" width="1600" height="1224" fetchpriority="high">
-    </figure>
-    <p class="cap">Spritemare with <a href="https://polyculegames.com">Wyrmsworn</a> loaded: the village of Gullhaven in the scene editor.</p>
-  </div>
-</section>
-
-<section id="engine">
-  <div class="wrap">
-    <p class="eyebrow">The engine</p>
-    <h2>Built for an agent's feedback loop</h2>
-    <p class="sub">The engine core is genre-neutral. Genre systems come from kits, and a game is mostly tables.</p>
-    <div class="grid g3">
-      <article class="card">
-        <h3>One content set, many targets</h3>
-        <p>The same game cooks into a Dreamcast pack, a PS3 pack or a desktop preview, and the preview loads exactly the pack the console would get. Dreamcast is the default profile, so content is built to the strictest budget first and <code>cook</code> fails when a scene blows the RAM, VRAM, triangle, draw-call or sound-RAM budget.</p>
-      </article>
-      <article class="card">
-        <h3>Every command returns a JSON report</h3>
-        <p>Diagnostics carry the file, line and path, and usually a suggested fix. <code>sim</code> and <code>test</code> are deterministic and headless, with scripted input and assertions on flags, vars, items, scene and entities, plus visual checks on the rendered frame.</p>
-      </article>
-      <article class="card">
-        <h3>Dialogue and cutscenes as screenplays</h3>
-        <p><code>.sms</code> files compile to bytecode for a small VM with one blocking main thread and four background threads. Hook arguments are type-checked against your tables.</p>
-      </article>
-      <article class="card">
-        <h3>Kits with data contracts</h3>
-        <p><code>jrpg</code>, <code>platformer</code>, <code>shmup2d</code>, <code>shmup3d</code> and <code>puzzle</code> kits each ship a <code>kit.json</code> the validator enforces. The core stays out of the way.</p>
-      </article>
-      <article class="card">
-        <h3>Live reload that keeps your place</h3>
-        <p><code>run --hot</code> snapshots play state and <code>run --resume</code> relaunches in the same scene, spot, flags, vars and items.</p>
-      </article>
-      <article class="card">
-        <h3>Ships as well as previews</h3>
-        <p><code>package</code> builds Windows, macOS and Linux releases, with MSIX for the Microsoft Store, Developer ID signing and notarization, and signed auto-update on dev and stable channels.</p>
-      </article>
-    </div>
-    <pre class="term" aria-label="Example commands"><span class="c"># validate, test headless, then play</span>
-<span class="p">$</span> spritemare validate -p mygame
-<span class="p">$</span> spritemare test -p mygame -t dreamcast -q
-<span class="p">$</span> spritemare sim -p mygame --scene scn_stage1 --frames 600 --screenshot out.png
-<span class="p">$</span> spritemare run -p mygame --hot</pre>
-  </div>
-</section>
-
-<section id="ide" class="alt">
-  <div class="wrap">
-    <p class="eyebrow">The IDE</p>
-    <h2>A game-aware Director, not a chat beside an editor</h2>
-    <p class="sub">Spritemare is a native SwiftUI app for macOS. The screenshots below are a real project: <b>Wyrmsworn</b>, a sprite JRPG with 72 enemies and a 15-chapter story, open in the IDE.</p>
-
-    <div class="split">
-      <ul class="points">
-        <li><b>Patches, not guesses.</b> The Director proposes search/replace edits on a scratch copy, validates them (up to three automatic repair rounds), tests them, and shows a diff to Accept, Reject or Re-roll. Nothing touches your project until you accept.</li>
-        <li><b>It plays its own changes.</b> For anything visible in play it runs the scratch copy headless, takes a screenshot, reads back on-screen text, music, flags and entities, and fixes its edits before you see them.</li>
-        <li><b>It can change the engine</b> when content alone can't. Engine edits stay local and revertible until you choose Ship.</li>
-        <li><b>Story-level checks.</b> Continuity finds dead flags, missing labels and quests that never start or finish across every script, and compares storyboards with what is actually implemented.</li>
-        <li><b>Round-trip-safe editors</b> for tables, scenes, maps, scripts and timelines that write back with the file's original key order, so diffs stay small.</li>
-      </ul>
-      <figure class="shot frame tall">
-        <img src="img/ide/data-tables.jpg" alt="Spritemare showing the AI Director beside the Wyrmsworn enemies table with sprite thumbnails" width="1600" height="1224" loading="lazy">
-      </figure>
-    </div>
-
-    <h3 class="gh">Wyrmsworn, open in the IDE</h3>
-    <div class="gallery">
-      <figure class="shot frame">
-        <img src="img/ide/scene-editor.jpg" alt="Scene editor with the Gullhaven map, entities and triggers" width="1600" height="1224" loading="lazy">
-        <figcaption><b>Scene editor.</b> The tilemap drawn from its tileset, with draggable entities and triggers and an inspector.</figcaption>
-      </figure>
-      <figure class="shot frame">
-        <img src="img/ide/assets.jpg" alt="Asset browser showing battle backdrops and an inspector" width="1600" height="1224" loading="lazy">
-        <figcaption><b>Assets.</b> Thumbnail grid, sidecar metadata, file info and &ldquo;Used by&rdquo; cross-references.</figcaption>
-      </figure>
-      <figure class="shot frame">
-        <img src="img/ide/scripts.jpg" alt="Script cards for a Wyrmsworn dialogue scene" width="1600" height="1224" loading="lazy">
-        <figcaption><b>Screenplay scripts.</b> Dialogue, commands as chips, and call links that jump across files.</figcaption>
-      </figure>
-      <figure class="shot frame">
-        <img src="img/ide/timeline.jpg" alt="Cutscene timeline with slides, fades and waits on a time axis" width="1600" height="1224" loading="lazy">
-        <figcaption><b>Cutscene timeline.</b> Slides, fades, waits and audio on a 60 fps time axis.</figcaption>
-      </figure>
-      <figure class="shot frame">
-        <img src="img/ide/story-bible.jpg" alt="Story bible with chapter cards and status" width="1600" height="1224" loading="lazy">
-        <figcaption><b>Story bible and Plan.</b> Chapters with status, checked against the scripts that exist.</figcaption>
-      </figure>
-      <figure class="shot frame">
-        <img src="img/ide/characters.jpg" alt="Character profile page for the Acolyte with portrait and details" width="1600" height="1224" loading="lazy">
-        <figcaption><b>Characters.</b> Portraits, sprites and profiles, cross-linked from scripts.</figcaption>
-      </figure>
+      <a class="btn" href="/">Go to the front page</a>
+      <a class="btn alt" href="/#games">See the games</a>
     </div>
   </div>
 </section>
-
-<section id="demos">
-  <div class="wrap">
-    <p class="eyebrow">Games</p>
-    <h2>Five games, one engine</h2>
-    <p class="sub">Wyrmsworn is our full-length JRPG. The other four are demos, each a complete game made only of JSON tables, generated art and audio, and the engine's kits, with no game code. The demo shots are real frames rendered headless by the engine itself at 640&times;480 (the Dreamcast profile).</p>
-
-    <article class="demo">
-      <div class="demo-text">
-        <p class="tagline">Sprite JRPG &middot; <code>jrpg</code> kit &middot; flagship</p>
-        <h3>WYRMSWORN</h3>
-        <p><i>The Ember of Ysmeir.</i> The world is built on the bones of dead gods, and someone is trying to wake one up. A full-length story with towns you can walk into, turn-based battles, a party, shops and cutscenes, all running on Spritemare and edited in the IDE above.</p>
-        <ul class="facts">
-          <li>15 chapters of story, 72 enemies and a cast of characters, all plain JSON and screenplay scripts</li>
-          <li>Pre-rendered sprites and painted tiles, with per-hero battle voices</li>
-          <li>Windows and Mac demo at <a href="https://polyculegames.com">polyculegames.com</a></li>
-        </ul>
-      </div>
-      <div class="strip wide">
-        <img src="img/demos/wyrm_village.jpg" alt="Wyrmsworn: the village of Gullhaven" width="960" height="540" loading="lazy">
-        <img src="img/demos/wyrm_boss.jpg" alt="Wyrmsworn: a turn-based boss battle against the Marrow Revenant" width="960" height="540" loading="lazy">
-        <img src="img/demos/wyrm_battle.jpg" alt="Wyrmsworn: auto-battle in a swamp" width="960" height="540" loading="lazy">
-        <img src="img/demos/wyrm_wyrmshift.jpg" alt="Wyrmsworn: a cutscene of the hero wreathed in fire" width="960" height="540" loading="lazy">
-      </div>
-    </article>
-
-    <article class="demo">
-      <div class="demo-text">
-        <p class="tagline">2D shoot &lsquo;em up &middot; <code>shmup2d</code> kit</p>
-        <h3>STARFALL SORTIE</h3>
-        <p>A vertical scroller across three stages with a boss at the end of each: Sentinel, Hive and Dreadnought. Collect upgrades, learn the patterns, chase a chain multiplier.</p>
-        <ul class="facts">
-          <li>18 bullet patterns and 55 timed wave formations</li>
-          <li>Blaster, wave and homing weapon families, five levels each</li>
-          <li>Graze, chain and stage bonuses, extra lives, saved hi-score</li>
-        </ul>
-      </div>
-      <div class="strip">
-        <img src="img/demos/s2d_title.png" alt="STARFALL SORTIE title screen" width="640" height="480" loading="lazy">
-        <img src="img/demos/s2d_stage1.png" alt="STARFALL SORTIE stage 1 gameplay" width="640" height="480" loading="lazy">
-        <img src="img/demos/s2d_stage2.png" alt="STARFALL SORTIE stage 2 asteroid field" width="640" height="480" loading="lazy">
-        <img src="img/demos/s2d_stage3.png" alt="STARFALL SORTIE stage 3 with turrets" width="640" height="480" loading="lazy">
-      </div>
-    </article>
-
-    <article class="demo">
-      <div class="demo-text">
-        <p class="tagline">3D shoot &lsquo;em up &middot; <code>shmup3d</code> kit</p>
-        <h3>HYPERION RUN</h3>
-        <p>The same kit rules in low-poly 3D: a rail shooter with a behind-the-ship chase camera, from neon grid canyons to crystal ice fields to an asteroid-choked finale.</p>
-        <ul class="facts">
-          <li>Shares its stages, bosses and scoring with the 2D version</li>
-          <li>Pulse, arc, seeker and rocket weapon families</li>
-          <li>Real meshes, lighting and camera, within the Dreamcast budget</li>
-        </ul>
-      </div>
-      <div class="strip">
-        <img src="img/demos/s3d_title.png" alt="HYPERION RUN title screen over a neon grid" width="640" height="480" loading="lazy">
-        <img src="img/demos/s3d_stage1.png" alt="HYPERION RUN stage 1 chase camera" width="640" height="480" loading="lazy">
-        <img src="img/demos/s3d_stage2.png" alt="HYPERION RUN stage 2 crystal ice field" width="640" height="480" loading="lazy">
-        <img src="img/demos/s3d_stage3.png" alt="HYPERION RUN stage 3 asteroid boss fight" width="640" height="480" loading="lazy">
-      </div>
-    </article>
-
-    <article class="demo">
-      <div class="demo-text">
-        <p class="tagline">2D platformer &middot; <code>platformer</code> kit</p>
-        <h3>COGWHEEL HOLLOW</h3>
-        <p>Three levels: Sunny Meadows, Crystal Caves and Cogwheel Citadel, with a boss behind a goal that stays locked until it falls.</p>
-        <ul class="facts">
-          <li>Springs, one-way, moving, crumbling and ice platforms</li>
-          <li>Saws, crushers, flame jets, turrets and falling rocks</li>
-          <li>Keys and doors, checkpoints, boots, fire flower and star power-ups</li>
-        </ul>
-      </div>
-      <div class="strip">
-        <img src="img/demos/pf_title.png" alt="COGWHEEL HOLLOW title screen" width="640" height="480" loading="lazy">
-        <img src="img/demos/pf_l1.png" alt="COGWHEEL HOLLOW level 1 grass meadow" width="640" height="480" loading="lazy">
-        <img src="img/demos/pf_l2.png" alt="COGWHEEL HOLLOW level 2 ice and lava caves" width="640" height="480" loading="lazy">
-        <img src="img/demos/pf_l3.png" alt="COGWHEEL HOLLOW level 3 clockwork citadel with crushers" width="640" height="480" loading="lazy">
-      </div>
-    </article>
-
-    <article class="demo">
-      <div class="demo-text">
-        <p class="tagline">Word puzzle &middot; <code>puzzle</code> kit</p>
-        <h3>INKWELL</h3>
-        <p>Letters fall into a well. Trace a path of touching tiles to spell a word and the tiles burst. But the inkwell is leaking: ink blots creep over tiles, and the only way to wash them away is to spell a word right next to them.</p>
-        <ul class="facts">
-          <li>Seven rounds with chain, lipogram and ladder rules</li>
-          <li>Gold, bomb and wild tiles, up to three stars a round</li>
-          <li>A 4,000-word dictionary, and no art: the kit draws the tiles</li>
-        </ul>
-      </div>
-      <div class="strip two">
-        <img src="img/demos/ink_title.png" alt="INKWELL title screen with falling letter tiles" width="640" height="480" loading="lazy">
-        <img src="img/demos/ink_play.png" alt="INKWELL round 1 board of letter tiles" width="640" height="480" loading="lazy">
-      </div>
-    </article>
-  </div>
-</section>
-
-<section id="targets" class="alt">
-  <div class="wrap">
-    <p class="eyebrow">Targets</p>
-    <h2>Retro hardware, modern workflow</h2>
-    <div class="grid g3">
-      <article class="card"><h3>Sega Dreamcast</h3><p>KallistiOS backend in Docker. Builds a <code>.cdi</code>. The strictest content profile and the default.</p></article>
-      <article class="card"><h3>PlayStation 3</h3><p>PSL1GHT backend with the RSX renderer, big-endian packs, builds a <code>.pkg</code>. Runs on real hardware.</p></article>
-      <article class="card"><h3>Desktop</h3><p>SDL2 and OpenGL on macOS, Linux and Windows. Fast preview plus signed release packaging with auto-update.</p></article>
-    </div>
-    <p class="note">Spritemare is built by <a href="https://polyculegames.com">Polycule Games</a>, who also make Wyrmsworn.</p>
-  </div>
-</section>
-
 </main>
 
 <footer>
@@ -259,19 +46,5 @@
     <span class="built">Built by <a href="https://polyculegames.com">Polycule Games</a></span>
   </div>
 </footer>
-
-<div class="lb" id="lb" hidden><img alt=""><button aria-label="Close">&times;</button></div>
-<script>
-(function(){
-  var lb=document.getElementById('lb'),im=lb.querySelector('img');
-  function close(){lb.hidden=true;im.removeAttribute('src');}
-  document.addEventListener('click',function(e){
-    var t=e.target;
-    if(t.tagName==='IMG'&&t.closest('.shot,.strip')){im.src=t.src;im.alt=t.alt;im.className=(t.closest('.strip')&&!t.closest('.wide'))?'px':'';lb.hidden=false;}
-    else if(lb.contains(t)){close();}
-  });
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
-})();
-</script>
 </body>
 </html>
