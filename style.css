@@ -112,21 +112,12 @@ footer .brand{font-size:15px;margin:0}
 .strip.wide{grid-template-columns:repeat(2,1fr)}
 .strip.wide img{image-rendering:auto;aspect-ratio:16/9;object-fit:cover}
 
-/* 2026-12: hero line, today note, era and roadmap labels, wide game strips */
+/* 2026-12: hero line, wide game strips */
 .flipline{margin:0 0 22px;font:700 clamp(19px,2.6vw,26px) var(--sans);color:var(--ink);min-height:1.5em}
-.today{margin:34px 0 0;max-width:820px;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:16px 20px}
-.today p{margin:0;font-size:15.5px;line-height:1.6;color:#c8cfeb}
-.today b{color:var(--ink)}
 .heroshots{grid-template-columns:repeat(4,1fr)}
 .strip.hd img{image-rendering:auto;aspect-ratio:16/9;object-fit:cover}
 .gallery .shot img.keep-right{object-position:right top}
 .g4{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
-.pill{display:inline-block;margin:0 0 12px;padding:3px 10px;border-radius:999px;font:700 11.5px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--gold);border:1px solid #ffd16666;background:#ffd16614}
-.pill.ok{color:var(--teal);border-color:#56e0d066;background:#56e0d014}
-.pill.early{color:#ffb3d1;border-color:#ff5fa266;background:#ff5fa214}
-.pill.inline{margin:0 0 0 8px;vertical-align:middle}
-.card.plan{border-style:dashed;background:#141830aa}
-.card .pill + h3{margin-top:0}
 .split.even{grid-template-columns:1fr 1fr;margin:44px 0 0}
 .body{margin:0;color:#c8cfeb;font-size:16px;line-height:1.65}
 .proof{margin-top:48px;padding:28px 28px 26px;background:var(--panel);border:1px solid var(--line);border-radius:14px}
@@ -141,7 +132,6 @@ footer .brand{font-size:15px;margin:0}
 .gh.band + .sub{margin:10px 0 0}
 .gh.band + .demo,.gh.band + .sub + .demo{border-top:0}
 .anchor{scroll-margin-top:70px}
-.two-kinds{margin-bottom:8px}
 @media (max-width:900px){
   .split.even{grid-template-columns:1fr;gap:28px}
   .heroshots{grid-template-columns:repeat(2,1fr)}
@@ -158,9 +148,5 @@ footer .brand{font-size:15px;margin:0}
 .strip.three.hd{grid-template-columns:repeat(2,1fr)}
 .strip.three.hd img:first-child{grid-column:1 / -1}
 .strip.soft img{image-rendering:auto}
-.card p.pill{display:inline-block;margin:0 0 12px;font:700 11.5px var(--mono);color:var(--gold);line-height:1.5}
-.card p.pill.ok{color:var(--teal)}
-.card p.pill.early{color:#ffb3d1}
-.card .pill + h3{display:block}
 
 .tagline-hero{margin:0 0 22px;font:700 clamp(19px,2.6vw,27px)/1.35 var(--sans);color:var(--ink);max-width:760px}
