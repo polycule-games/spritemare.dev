@@ -642,15 +642,6 @@
   });
   document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
 })();
-(function(){
-  var el=document.getElementById('flip');
-  if(!el||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-  var words=['the family reunion.','a birthday.','game night.','your class.','your friends.'],i=0;
-  setInterval(function(){
-    el.classList.add('out');
-    setTimeout(function(){i=(i+1)%words.length;el.textContent=words[i];el.classList.remove('out');},350);
-  },2400);
-})();
 </script>
 </body>
 </html>
