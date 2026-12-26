@@ -152,3 +152,8 @@ footer .brand{font-size:15px;margin:0}
 .strip.soft img{image-rendering:auto}
 
 .tagline-hero{margin:0 0 22px;font:700 clamp(19px,2.6vw,27px)/1.35 var(--sans);color:var(--ink);max-width:760px}
+.hero.page{padding-bottom:36px}
+.btns.more{margin-top:34px;justify-content:center}
+.feat .card h3{margin-bottom:12px}
+.feat .facts{font-size:14.5px;color:#c2c9e6}
+.foot .built a{margin:0 2px}
