@@ -85,6 +85,7 @@ h3{margin:0 0 8px;font:700 19px var(--sans)}
 .strip.two{grid-template-columns:repeat(2,1fr);max-width:520px}
 .strip img{border-radius:8px;border:1px solid var(--line);image-rendering:pixelated;cursor:zoom-in;background:#000;transition:transform .15s}
 .strip img:hover{transform:translateY(-3px)}
+.strip a{display:block}.strip a img{cursor:pointer;width:100%}
 
 .note{margin:36px 0 0;color:var(--mute)}
 footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mute);font-size:14px}
