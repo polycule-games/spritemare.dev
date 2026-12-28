@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:spritemare="https://spritemare.dev/xml">
+  <channel>
+    <title>Spritemare</title>
+    <item>
+      <title>Version 0.2.563</title>
+      <pubDate>Mon, 28 Dec 2026 01:14:10 +0000</pubDate>
+      <sparkle:version>202612271758</sparkle:version>
+      <sparkle:shortVersionString>0.2.563</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <spritemare:engine>552-6213b4e</spritemare:engine>
+      <spritemare:daemon>245-f72e012</spritemare:daemon>
+      <description><![CDATA[<p><b>This update brings Spritemare 0.2.563, engine 552 and daemon 245.</b> The engine builds and plays your games; the daemon is the helper the Director works in. All three come with it.</p><ul><li>Fixed: the Director stopped in the middle of an answer because its helper crashed, at nearly every answer. It was in version 0.2.562 only. Nothing in your games was damaged; send your last message again, or press Resume.</li><li>After an update, Spritemare now says which app, engine and daemon it brought.</li></ul>]]></description>
+      <enclosure url="https://github.com/polycule-games/spritemare.dev/releases/download/spritemare-v0.2.563-202612271758/Spritemare.zip" type="application/octet-stream" sparkle:edSignature="x2Z+hQmPr6c0i0e0/2vmOXEqpHWLKdreSM6UMJRTQlbeCF8zQdCcAd++LgcrVtktfV0WHczxL2kNtEut69V2Bg==" length="74659817"/>
+    </item>
+  </channel>
+</rss>
