@@ -78,6 +78,8 @@ a.game:hover img{transform:scale(1.015)}
 a.game b::after{content:" \25B6";font-size:.62em;color:var(--pink);vertical-align:.14em}
 .end{text-align:center;padding:70px 0 130px}
 .end .pill{padding:0;font-size:34px}
+.end .write{margin:44px auto 0}
+.end .write+.cta{margin-top:26px}
 .last{font-size:clamp(38px,6vw,80px);line-height:1.05;font-weight:800;letter-spacing:-.03em}
 footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mute);font-size:16px}
 .foot{display:flex;justify-content:space-between;gap:16px}
