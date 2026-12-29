@@ -3,16 +3,16 @@
   <channel>
     <title>Spritemare</title>
     <item>
-      <title>Version 0.2.563</title>
-      <pubDate>Mon, 28 Dec 2026 01:14:10 +0000</pubDate>
-      <sparkle:version>202612271758</sparkle:version>
-      <sparkle:shortVersionString>0.2.563</sparkle:shortVersionString>
+      <title>Version 0.2.598</title>
+      <pubDate>Tue, 29 Dec 2026 22:08:30 +0000</pubDate>
+      <sparkle:version>202612291501</sparkle:version>
+      <sparkle:shortVersionString>0.2.598</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <spritemare:engine>552-6213b4e</spritemare:engine>
-      <spritemare:daemon>245-f72e012</spritemare:daemon>
-      <description><![CDATA[<p><b>This update brings Spritemare 0.2.563, engine 552 and daemon 245.</b> The engine builds and plays your games; the daemon is the helper the Director works in. All three come with it.</p><ul><li>Fixed: the Director stopped in the middle of an answer because its helper crashed, at nearly every answer. It was in version 0.2.562 only. Nothing in your games was damaged; send your last message again, or press Resume.</li><li>After an update, Spritemare now says which app, engine and daemon it brought.</li></ul>]]></description>
-      <enclosure url="https://github.com/polycule-games/spritemare.dev/releases/download/spritemare-v0.2.563-202612271758/Spritemare.zip" type="application/octet-stream" sparkle:edSignature="x2Z+hQmPr6c0i0e0/2vmOXEqpHWLKdreSM6UMJRTQlbeCF8zQdCcAd++LgcrVtktfV0WHczxL2kNtEut69V2Bg==" length="74659817"/>
+      <spritemare:engine>560-2d1ad2a</spritemare:engine>
+      <spritemare:daemon>269-a5ed8a7</spritemare:daemon>
+      <description><![CDATA[<p><b>This update brings Spritemare 0.2.598, engine 560 and daemon 269.</b> The engine builds and plays your games; the daemon is the helper the Director works in. All three come with it.</p><ul><li>Setting up is a short wizard now: what you use for building, and what you use for pictures (Google Gemini, Cloudflare, or your own art).</li><li>No picture AI? Paste or drop your own art. The Director builds with a stand-in and gives you a prompt for each picture.</li><li>⌘R plays from the last spot you played, with your latest changes. ⇧⌘R plays from the beginning.</li><li>The script timeline shows every command, with fields to change it.</li><li>Dragging follows your hand in 3D scenes, and the finished picture is there in about half a second.</li><li>The Director changes a picture at its original, so an old picture does not come back, and answers plainly when you write to it while it works.</li><li>Your own changes stay: undoing a kit change, or a script the Director runs, no longer takes them back.</li><li>If the daemon stops while a game is open, the app starts it again on the same game.</li></ul>]]></description>
+      <enclosure url="https://github.com/polycule-games/spritemare.dev/releases/download/spritemare-v0.2.598-202612291501/Spritemare.zip" type="application/octet-stream" sparkle:edSignature="jYw07VBYsGAm1jSPsOrlTdueCHnB6TBEYC/yRvO6ca8Wv/ndY+73VW9j4H7VkXUzESEK5KPcadhrJNYjjINlDg==" length="75890907"/>
     </item>
   </channel>
 </rss>
