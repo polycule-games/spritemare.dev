@@ -13,7 +13,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=28">
+<link rel="stylesheet" href="style.css?v=29">
 </head>
 <body>
 <header class="nav"><div class="wrap nav-in">
@@ -100,10 +100,10 @@
 <section class="end">
   <div class="wrap">
     <h2 class="writeh" id="contact">Want an early look?</h2>
-    <p class="lead write">Or just want to talk? Write to me.</p>
     <form class="contact" action="https://docs.google.com/forms/d/e/1FAIpQLSf2qgDsIQ67T3vKAAaLPuo7bNBfY4Yts_tGpCT9dJeT7Y1oHQ/formResponse" method="post" target="sent">
       <label>Your name<input name="entry.1084491196" autocomplete="name" maxlength="200" required></label>
       <label>Your email<input name="entry.1565831083" type="email" autocomplete="email" maxlength="200" required></label>
+      <label class="wide">I'm a&hellip;<select name="entry.1487059353" required><option value="" disabled selected>Pick one</option><option>Investor</option><option>Game developer</option><option>Creator or YouTuber</option><option>Player</option><option>Teacher or student</option><option>Media</option><option>Something else</option></select></label>
       <label class="wide">Message<textarea name="entry.885084049" rows="5" maxlength="4000" required></textarea></label>
       <label class="trap" aria-hidden="true">Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label>
       <div class="wide send"><button class="btn" type="submit">Send</button></div>
@@ -134,7 +134,7 @@
     if(bot){e.preventDefault();done();return;}
     sent=true;f.querySelector('button').disabled=true;f.querySelector('button').textContent='Sending';
   });
-  function done(){f.hidden=true;document.querySelector('.write').hidden=true;t.hidden=false;t.scrollIntoView({block:'center'});}
+  function done(){f.hidden=true;t.hidden=false;t.scrollIntoView({block:'center'});}
   fr.addEventListener('load',function(){if(sent)done();});
 })();
 </script>
