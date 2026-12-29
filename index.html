@@ -13,7 +13,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=26">
+<link rel="stylesheet" href="style.css?v=27">
 </head>
 <body>
 <header class="nav"><div class="wrap nav-in">
@@ -98,7 +98,19 @@
 </section>
 
 <section class="end">
-  <div class="wrap"><p class="last">Your turn in the chair.</p><p class="cta mid"><span class="pill">Coming soon</span></p><p class="lead write">Want an early look, or just want to talk? Write to me.</p><p class="cta mid"><a class="btn alt" href="mailto:hello@spritemare.dev?subject=Spritemare">hello@spritemare.dev</a></p></div>
+  <div class="wrap"><p class="last">Your turn in the chair.</p><p class="cta mid"><span class="pill">Coming soon</span></p>
+    <h2 class="writeh" id="contact">Want an early look?</h2>
+    <p class="lead write">Or just want to talk? Write to me.</p>
+    <form class="contact" action="https://docs.google.com/forms/d/e/1FAIpQLSf2qgDsIQ67T3vKAAaLPuo7bNBfY4Yts_tGpCT9dJeT7Y1oHQ/formResponse" method="post" target="sent">
+      <label>Your name<input name="entry.1084491196" autocomplete="name" maxlength="200" required></label>
+      <label>Your email<input name="entry.1565831083" type="email" autocomplete="email" maxlength="200" required></label>
+      <label class="wide">Message<textarea name="entry.885084049" rows="5" maxlength="4000" required></textarea></label>
+      <label class="trap" aria-hidden="true">Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label>
+      <div class="wide send"><button class="btn" type="submit">Send</button><span>or email <a href="mailto:hello@spritemare.dev?subject=Spritemare">hello@spritemare.dev</a></span></div>
+    </form>
+    <p class="lead thanks" role="status" hidden>Thank you. I got your message and will write back.</p>
+    <iframe name="sent" title="Sends the form" hidden></iframe>
+  </div>
 </section>
 </main>
 <footer><div class="wrap foot"><span>Made by <a href="https://polyculegames.com">Polycule Games</a></span><a href="games.html">Games</a></div></footer>
@@ -111,6 +123,19 @@
   var o=new IntersectionObserver(function(es){es.forEach(function(e){if(still.matches)return;if(e.isIntersecting){var p=e.target.play();if(p)p.catch(function(){});}else e.target.pause();});},{threshold:.2});
   v.forEach(function(x){o.observe(x);});
   still.addEventListener('change',function(){if(still.matches)stop();});
+})();
+
+// the contact form: the answer lands in a hidden frame, so the visitor stays on the page
+(function(){
+  var f=document.querySelector('.contact'),t=document.querySelector('.thanks'),fr=document.querySelector('iframe[name=sent]'),sent=false;
+  if(!f)return;
+  f.addEventListener('submit',function(e){
+    var bot=f.elements.website.value; f.elements.website.disabled=true;
+    if(bot){e.preventDefault();done();return;}
+    sent=true;f.querySelector('button').disabled=true;f.querySelector('button').textContent='Sending';
+  });
+  function done(){f.hidden=true;document.querySelector('.write').hidden=true;t.hidden=false;t.scrollIntoView({block:'center'});}
+  fr.addEventListener('load',function(){if(sent)done();});
 })();
 </script>
 </body>
