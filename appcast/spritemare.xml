@@ -3,16 +3,16 @@
   <channel>
     <title>Spritemare</title>
     <item>
-      <title>Version 0.2.608</title>
-      <pubDate>Wed, 30 Dec 2026 02:17:24 +0000</pubDate>
-      <sparkle:version>202612291909</sparkle:version>
-      <sparkle:shortVersionString>0.2.608</sparkle:shortVersionString>
+      <title>Version 0.2.610</title>
+      <pubDate>Wed, 30 Dec 2026 02:45:52 +0000</pubDate>
+      <sparkle:version>202612291939</sparkle:version>
+      <sparkle:shortVersionString>0.2.610</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
       <spritemare:engine>560-2d1ad2a</spritemare:engine>
-      <spritemare:daemon>271-1610122</spritemare:daemon>
-      <description><![CDATA[<p><b>This update brings Spritemare 0.2.608, engine 560 and daemon 271.</b> The engine builds and plays your games; the daemon is the helper the Director works in. All three come with it.</p><ul><li>Accept only some files of a change, or press Fix… and say what should be different: the Director goes on from that change.</li><li>What you talk about opens beside the chat: a scene, a character, a script. It never takes the panel while you use it.</li><li>The chat stays where you read while the Director writes, and is no longer cut off beside a wide panel.</li><li>Ask for as many pictures as you like: it used to stop at six and say nothing. A picture that is not there says so, and can be drawn.</li><li>Scenes can be searched, sorted and filtered. The name players see is at the top of each scene's panel.</li><li>Ask about the story or the day's work while the Director is busy, and get an answer.</li><li>The buttons at the top right are solid for what is open and hollow for what is closed.</li></ul>]]></description>
-      <enclosure url="https://github.com/polycule-games/spritemare.dev/releases/download/spritemare-v0.2.608-202612291909/Spritemare.zip" type="application/octet-stream" sparkle:edSignature="7IvlUalcmwNfvlEinajzM4i7kApn2rEmPbOIM3iyak2J8GSl+WqVmQdni60cnsTOE5L5zzgK3iadMELrgAnZCQ==" length="76254145"/>
+      <spritemare:daemon>273-e22f9b7</spritemare:daemon>
+      <description><![CDATA[<p><b>This update brings Spritemare 0.2.610, engine 560 and daemon 273.</b> The engine builds and plays your games; the daemon is the helper the Director works in. All three come with it.</p><ul><li>Fixed: many messages waiting for the Director, as after Fix all with Director, filled the chat and pushed the message box off the window. They are folded to one line now, with Remove All.</li><li>Fixed: a new section at the top of design/story.md gave every chapter a second storyboard file, each time Spritemare started.</li><li>Accept only some files of a change, or press Fix… and say what should be different: the Director goes on from that change.</li><li>What you talk about opens beside the chat: a scene, a character, a script. It never takes the panel while you use it.</li><li>The chat stays where you read while the Director writes, and is no longer cut off beside a wide panel.</li><li>Ask for as many pictures as you like: it used to stop at six and say nothing. A picture that is not there says so, and can be drawn.</li><li>Scenes can be searched, sorted and filtered. The name players see is at the top of each scene's panel.</li><li>Ask about the story or the day's work while the Director is busy, and get an answer.</li><li>The buttons at the top right are solid for what is open and hollow for what is closed.</li></ul>]]></description>
+      <enclosure url="https://github.com/polycule-games/spritemare.dev/releases/download/spritemare-v0.2.610-202612291939/Spritemare.zip" type="application/octet-stream" sparkle:edSignature="Htgb+nRtfIg6YfmWPxKFzCrJQPbE5lr6ckUUgQZqgyY30bRmb55JTZjjlkDdAvtxfwq9ddzutSZOX5vOIPOcAw==" length="76269319"/>
     </item>
   </channel>
 </rss>
