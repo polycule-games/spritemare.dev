@@ -26,6 +26,14 @@
   <div class="wrap over"><h1>Direct a game.<br><span class="grad">Play it tonight.</span></h1><p class="lead">Say what you want and Spritemare builds it. Then take the chair: move the camera, set the light, call the scene.</p><p class="cta"><span class="pill">Coming soon</span><a class="btn alt" href="#games">Play the games</a></p></div>
 </section>
 
+<section id="trailer">
+  <div class="wrap">
+    <h2>And now, a word from 1986.</h2>
+    <p class="lead">Turn your sound on. Chip has been waiting for you.</p>
+    <figure class="screen"><video controls playsinline preload="none" poster="img/new/trailer.jpg" width="1280" height="720" aria-label="The Spritemare trailer, made like a television commercial of the 1980s: a plastic-looking host with teal hair shouts about making games, between recordings of the app and of games"><source src="clips/trailer.mp4" type="video/mp4"><track kind="captions" src="clips/trailer.vtt" srclang="en" label="English"></video></figure>
+  </div>
+</section>
+
 <section>
   <div class="wrap">
     <h2>Every shot is yours.</h2>
@@ -117,7 +125,7 @@
 <script>
 // clips play only while they are on screen, and never for people who turn motion off: they see the still picture
 (function(){
-  var v=[].slice.call(document.querySelectorAll('video')),still=matchMedia('(prefers-reduced-motion: reduce)');
+  var v=[].slice.call(document.querySelectorAll('video[muted]')),still=matchMedia('(prefers-reduced-motion: reduce)');
   function stop(){v.forEach(function(x){x.pause();x.removeAttribute('autoplay');x.load();});}
   if(still.matches||!('IntersectionObserver' in window)){return;}
   var o=new IntersectionObserver(function(es){es.forEach(function(e){if(still.matches)return;if(e.isIntersecting){var p=e.target.play();if(p)p.catch(function(){});}else e.target.pause();});},{threshold:.2});
